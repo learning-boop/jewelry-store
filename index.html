@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300..700&display=swap">
+<title>Swarnabharanam Jewelry Store | Fine gold and gemstone pieces, online</title>
+<meta name="description" content="Swarnabharanam Jewelry Store: bridal sets, temple jewelry, bangles and everyday gold. Shop the collection online.">
+<style>
+:root{--serif:"Cormorant Garamond",Georgia,serif;--sans:Jost,system-ui,sans-serif;--ivory:#F7F3EC;--sand:#EDE4D6;--ink:#1F1D1B;--muted:#5C564F;--gold:#7E5E16;--gold-l:#D9B45A;--charcoal:#2A2826;--line:rgba(31,29,27,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:auto}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{width:min(1180px,calc(100% - 40px));margin:0 auto}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;letter-spacing:-.005em}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(247,243,236,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-family:var(--serif);font-size:2.15rem;font-weight:600;letter-spacing:.01em}
+.logo span{color:var(--gold)}
+nav.main{display:flex;gap:26px;font-size:.93rem}
+nav.main a{position:relative;padding:4px 0;white-space:nowrap}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--gold);transition:width .35s ease}
+nav.main a:hover::after{width:100%}
+.bag-btn{position:relative;display:flex;align-items:center;gap:9px;height:44px;padding:0 18px 0 15px;border-radius:999px;background:var(--ink);color:var(--ivory);font-size:.92rem;font-weight:500;transition:background .25s}
+.bag-btn:hover{background:#3a3631}
+.bag-btn svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.bag-btn b{min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--gold-l);color:var(--ink);display:inline-grid;place-items:center;font-size:.75rem;font-weight:700}
+.bag-btn b.bump{animation:bump .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes bump{40%{transform:scale(1.35)}}
+
+/* cart drawer */
+.cart-veil{position:fixed;inset:0;z-index:60;background:rgba(20,16,12,.45);backdrop-filter:blur(3px);opacity:0;visibility:hidden;transition:opacity .4s,visibility 0s .4s}
+.cart{position:fixed;top:0;right:0;bottom:0;z-index:61;width:min(440px,100%);display:flex;flex-direction:column;background:var(--ivory);box-shadow:-30px 0 60px -30px rgba(0,0,0,.4);transform:translateX(100%);visibility:hidden;transition:transform .5s cubic-bezier(.22,1,.36,1),visibility 0s .5s}
+.cart-open .cart-veil{opacity:1;visibility:visible;transition-delay:0s}
+.cart-open .cart{transform:none;visibility:visible;transition-delay:0s}
+.cart-head{display:flex;align-items:center;justify-content:space-between;padding:22px 26px;border-bottom:1px solid var(--line)}
+.cart-head h2{font-size:2rem}
+.cart-head h2 span{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin-left:6px;letter-spacing:0}
+.cart-x{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;transition:background .2s}
+.cart-x:hover{background:var(--sand)}
+.cart-x svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+.cart-list{list-style:none;flex:1;overflow-y:auto;padding:6px 26px}
+.ci{display:grid;grid-template-columns:84px 1fr auto;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);animation:ciIn .45s cubic-bezier(.22,1,.36,1)}
+.ci:last-child{border-bottom:0}
+@keyframes ciIn{from{opacity:0;transform:translateX(16px)}}
+.ci img{width:84px;height:84px;border-radius:14px;object-fit:cover;background:var(--sand)}
+.ci-name{font-family:var(--serif);font-weight:600;font-size:1.25rem;line-height:1.2}
+.ci-mat{font-size:.8rem;color:var(--muted);margin:3px 0 10px}
+.qty{display:inline-flex;align-items:center;height:34px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.qty button{width:32px;height:32px;border-radius:50%;font-size:1.05rem;line-height:1;color:var(--ink);transition:background .2s}
+.qty button:hover{background:var(--sand)}
+.qty span{min-width:22px;text-align:center;font-size:.9rem;font-weight:600}
+.ci-right{display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between}
+.ci-price{font-family:var(--serif);font-weight:600;font-size:1.2rem;white-space:nowrap}
+.ci-rm{font-size:.8rem;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.ci-rm:hover{color:#8A2E1C}
+.cart-empty{flex:1;display:grid;place-content:center;justify-items:center;gap:14px;padding:40px 26px;text-align:center}
+.cart-empty svg{width:54px;height:54px;fill:none;stroke:var(--gold);stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.cart-empty h3{font-size:1.5rem}
+.cart-empty p{color:var(--muted);font-size:.95rem;max-width:260px}
+.cart-foot{padding:22px 26px 26px;border-top:1px solid var(--line);background:#fff}
+.cart-sum{display:flex;justify-content:space-between;align-items:baseline}
+.cart-sum span{font-size:.95rem;color:var(--muted)}
+.cart-sum strong{font-family:var(--serif);font-weight:600;font-size:1.95rem}
+.cart-fine{font-size:.8rem;color:var(--muted);margin:4px 0 18px}
+.btn-dark,.btn-line{display:flex;align-items:center;justify-content:center;width:100%;height:52px;border-radius:999px;font-weight:600;font-size:.95rem;transition:background .25s,color .25s,border-color .25s}
+.btn-dark{background:var(--ink);color:var(--ivory)}
+.btn-dark:hover{background:var(--gold)}
+.btn-line{margin-top:10px;border:1px solid rgba(31,29,27,.25)}
+.btn-line:hover{border-color:var(--ink)}
+.cart-empty .btn-dark{width:auto;padding:0 28px;margin-top:6px}
+.menu-btn{display:none;width:44px;height:44px;align-items:center;justify-content:center;border-radius:50%}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:22px;height:2px;background:var(--ink);position:relative;transition:transform .3s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-7px}.menu-btn span::after{top:7px}
+.menu-open .menu-btn span{background:transparent}
+.menu-open .menu-btn span::before{top:0;transform:rotate(45deg)}
+.menu-open .menu-btn span::after{top:0;transform:rotate(-45deg)}
+.mobile-nav{display:none}
+
+/* hero: seven photos open from one stack, then spread into a stepped row */
+.sh{position:relative;height:calc(100svh - 72px);min-height:0;padding:0;overflow:hidden;background:var(--ivory);color:var(--ink);--u:1px}
+.sh-strip{position:absolute;left:0;top:0;width:100%;height:100%;overflow:hidden;pointer-events:none}
+.sh-card{position:absolute;left:0;top:0;border-radius:2px;overflow:hidden;contain:strict;visibility:hidden;outline:3px solid rgba(0,0,0,.002);background:var(--sand)}
+.sh-card img{position:absolute;left:0;top:0;width:auto;height:auto;max-width:none;transform-origin:0 0}
+.sh-label,.sh-acts,.sh-h,.sh-p,.sh-mq{position:absolute;z-index:2}
+.sh-acts{z-index:3}
+.sh-label{left:calc(var(--u)*22);top:calc(var(--u)*22);height:max(30px,calc(var(--u)*41));display:flex;align-items:center;font-size:max(11px,calc(var(--u)*12.4));font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.sh-acts{right:calc(var(--u)*22);top:calc(var(--u)*22);display:flex;gap:calc(var(--u)*12.5)}
+.sh-btn{display:inline-flex;align-items:center;justify-content:center;height:max(34px,calc(var(--u)*41));padding:0 max(14px,calc(var(--u)*20));border-radius:999px;font-family:var(--sans);font-size:max(11px,calc(var(--u)*12.4));font-weight:600;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;background:var(--sand);color:var(--ink);transition:filter .2s}
+.sh-btn.ink{background:var(--ink);color:var(--ivory)}
+.sh-btn:hover{filter:brightness(.88)}
+.sh-btn:focus-visible{outline:3px solid var(--ink);outline-offset:5px}
+.sh-h{left:calc(var(--u)*48);bottom:calc(var(--u)*169);margin:0;font-family:var(--serif);font-weight:500;font-size:max(26px,calc(var(--u)*66));line-height:1.02;letter-spacing:-.012em;white-space:nowrap}
+.sh-h span{display:block}
+.sh-h em{color:var(--gold)}
+.sh-p{right:calc(var(--u)*48);bottom:calc(var(--u)*183);margin:0;font-size:max(12px,calc(var(--u)*17.3));line-height:1.45;letter-spacing:-.005em;text-align:right;white-space:nowrap;color:var(--muted)}
+.sh-p span{display:block}
+.sh-mq{left:0;right:0;bottom:calc(var(--u)*26);height:max(24px,calc(var(--u)*48));overflow:hidden}
+.sh-track{display:flex;height:100%;will-change:transform;animation:shMq var(--mq-dur,67s) linear infinite}
+@keyframes shMq{to{transform:translateX(calc(var(--tile,1306px)*-1))}}
+.sh-tile{position:relative;flex:none;width:var(--tile,1306px);height:100%}
+.sh-tile b{position:absolute;top:calc(50% + var(--u)*1.3);transform:translate(-50%,-50%);line-height:1;white-space:nowrap;font-family:var(--serif);font-weight:600;color:var(--ink)}
+.sh-tile b:nth-child(1){left:17.65%;font-size:max(12px,calc(var(--u)*21));letter-spacing:.125em}
+.sh-tile b:nth-child(2){left:42.6%;font-size:max(14px,calc(var(--u)*29));letter-spacing:.02em;font-style:italic;font-weight:500}
+.sh-tile b:nth-child(3){left:67.75%;font-size:max(12px,calc(var(--u)*23));letter-spacing:.32em}
+.sh-tile b:nth-child(4){left:92.6%;font-size:max(14px,calc(var(--u)*29));letter-spacing:.01em;font-style:italic;font-weight:500}
+/* phones and portrait tablets */
+.sh.t-stack{--pad:clamp(16px,4.6vw,44px)}
+.sh.t-stack .sh-label{display:none}
+.sh.t-stack .sh-acts{left:var(--pad);right:auto;top:14px;gap:8px}
+.sh.t-stack .sh-btn{height:42px;font-size:clamp(11px,2.9vw,13px);padding:0 clamp(12px,4vw,20px)}
+.sh.t-stack .sh-h{left:var(--pad);font-size:min(9.6vw,5.8svh,72px);line-height:1.04}
+.sh.t-stack .sh-p{left:var(--pad);right:auto;width:min(calc(100% - 2*var(--pad)),29em);text-align:left;white-space:normal;text-wrap:pretty;font-size:clamp(13px,min(3.85vw,2.2svh),19px);line-height:1.42}
+.sh.t-stack .sh-p span,.sh.t-short .sh-p span{display:inline}
+.sh.t-stack .sh-mq{bottom:8px;height:40px}
+.sh.t-stack .sh-tile b:nth-child(1){font-size:15px}.sh.t-stack .sh-tile b:nth-child(2){font-size:20px}
+.sh.t-stack .sh-tile b:nth-child(3){font-size:16px}.sh.t-stack .sh-tile b:nth-child(4){font-size:20px}
+/* landscape phones */
+.sh.t-short .sh-label{left:12px;top:10px;height:34px;font-size:11px}
+.sh.t-short .sh-acts{right:12px;top:10px;gap:6px}
+.sh.t-short .sh-btn{height:34px;font-size:11px;padding:0 12px}
+.sh.t-short .sh-h{left:18px;bottom:36px;font-size:min(4.6vw,8.6svh);line-height:1.04}
+.sh.t-short .sh-p{right:18px;bottom:36px;width:44vw;white-space:normal;text-wrap:pretty;font-size:max(11px,min(1.8vw,3.5svh));line-height:1.34}
+.sh.t-short .sh-mq{bottom:4px;height:26px}
+.sh.t-short .sh-tile b:nth-child(1){font-size:12px}.sh.t-short .sh-tile b:nth-child(2){font-size:15px}
+.sh.t-short .sh-tile b:nth-child(3){font-size:12px}.sh.t-short .sh-tile b:nth-child(4){font-size:15px}
+
+#hero{margin-bottom:40px}
+
+/* collection */
+section{padding:110px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:48px;flex-wrap:wrap}
+.head h2{font-size:clamp(2.2rem,4vw,3.4rem);margin-top:10px}
+.head a{font-weight:600;border-bottom:1px solid var(--ink);padding-bottom:2px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{display:flex;flex-direction:column;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 1px 0 var(--line);transition:transform .5s cubic-bezier(.22,1,.36,1),box-shadow .5s}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(42,40,38,.35)}
+.card .pic{aspect-ratio:1/1;overflow:hidden;background:var(--sand)}
+.card .pic img{height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.card:hover .pic img{transform:scale(1.04)}
+.card .body{flex:1;display:flex;flex-direction:column;padding:20px 22px 22px}
+.card h3{font-size:1.6rem;margin:8px 0 2px}
+.card .mat{font-size:.82rem;color:var(--muted);margin-bottom:10px}
+.card p.d{color:var(--muted);font-size:.92rem;line-height:1.55;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:18px;gap:12px}
+.card .price{font-family:var(--serif);font-weight:600;font-size:1.5rem;color:var(--ink);white-space:nowrap}
+.add{flex:none;white-space:nowrap;height:40px;padding:0 18px;border-radius:999px;background:var(--ink);color:var(--ivory);font-weight:600;font-size:.85rem;transition:background .3s}
+.add:hover{background:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:-20px 0 36px}
+.chip{height:40px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.9rem;transition:background .25s,color .25s,border-color .25s}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.card[hidden],.cart [hidden]{display:none}
+.card .price,.ci-price,.cart-sum strong,.steps b,.pop .lb{font-variant-numeric:lining-nums}
+.card .pic.sq img{object-position:50% 70%}
+
+/* craft band */
+.craft{background:var(--charcoal);color:var(--ivory);border-radius:36px;margin:0 20px;padding:110px 0;overflow:hidden;position:relative}
+.craft-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.craft h2{font-size:clamp(2.2rem,4vw,3.6rem);margin:12px 0 20px}
+.craft p{color:#CFC8BD;max-width:470px}
+.steps{list-style:none;margin-top:32px;display:grid;gap:18px}
+.steps li{display:grid;grid-template-columns:48px 1fr;gap:14px;align-items:start;padding-top:18px;border-top:1px solid rgba(247,243,236,.16)}
+.steps b{font-family:var(--serif);font-size:1.7rem;color:var(--gold-l);font-weight:500}
+.steps span{color:#CFC8BD;font-size:.95rem}
+.craft .pic{border-radius:24px;overflow:hidden}
+.craft .pic img{height:100%;object-fit:cover;aspect-ratio:4/5}
+
+/* hero: spatial showroom (3D glass window + tilted tile wall) */
+.hero{--glass:rgba(112,96,78,.62);--glass-hi:rgba(152,132,108,.86);--frame:rgba(130,112,92,.8);--edge:rgba(255,255,255,.22);--soft:rgba(255,255,255,.8);
+  position:relative;height:calc(100svh - 72px);min-height:600px;padding:0;overflow:hidden;color:#fff;background:#1a120c;container-type:size;isolation:isolate}
+.room{position:absolute;inset:-3%;z-index:-2;will-change:transform;background:
+  radial-gradient(16% 70% at 8% 30%,rgba(255,196,120,.22),transparent 70%),
+  radial-gradient(14% 60% at 92% 28%,rgba(255,196,120,.18),transparent 70%),
+  radial-gradient(60% 45% at 50% 108%,rgba(154,116,32,.3),transparent 70%),
+  repeating-linear-gradient(90deg,transparent 0 11.5%,rgba(0,0,0,.32) 11.5% 12%,rgba(255,210,150,.05) 12% 12.4%),
+  linear-gradient(180deg,#2b1d13 0%,#3a2718 45%,#21160e 100%)}
+.room::after{content:"";position:absolute;left:28%;right:28%;top:18%;bottom:18%;background:url(assets/bangles-classic-gold-set.webp) center/cover;filter:blur(70px) saturate(1.2);opacity:.3}
+.shade{position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(120% 95% at 50% 45%,transparent 55%,rgba(10,6,3,.5) 100%)}
+.corner{position:absolute;z-index:5;bottom:4.4cqh;font-size:clamp(12px,1vw,15px);font-weight:300;letter-spacing:.06em;color:var(--soft)}
+.corner.l{left:3.1cqw}
+.autoplay{position:absolute;z-index:5;right:3.1cqw;bottom:calc(4.4cqh - 8px);display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 14px;border-radius:999px;border:1px solid var(--edge);background:rgba(255,255,255,.08);color:var(--soft);font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;transition:background .2s,color .2s}
+.autoplay:hover{background:rgba(255,255,255,.18);color:#fff}
+.autoplay svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.autoplay .i-play{display:none;fill:currentColor}
+.autoplay[aria-pressed="true"] .i-play{display:inline}
+.autoplay[aria-pressed="true"] .i-pause{display:none}
+
+/* 16:9 scene, contained in the hero; --u = 1% of scene width */
+.scene{position:absolute;left:50%;top:50%;width:min(100cqw,177.78cqh);height:min(56.25cqw,100cqh);transform:translate(-50%,-50%);--u:calc(min(100cqw,177.78cqh)/100);perspective:calc(var(--u)*140)}
+.plane{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(var(--py,0deg)) rotateX(var(--px,0deg));will-change:transform}
+.g{background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,0) 40%),var(--glass);border:1px solid var(--edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 24px 50px -26px rgba(0,0,0,.65)}
+
+.win{position:absolute;left:15%;top:21%;width:36%;height:60%;transform:rotateY(-7deg) rotateZ(-.8deg);transform-origin:0 50%;transform-style:preserve-3d}
+.win .frame{position:absolute;inset:0;border-radius:calc(var(--u)*1.45);background:linear-gradient(165deg,rgba(255,255,255,.16),rgba(255,255,255,0) 35%),var(--frame);border:1px solid rgba(255,255,255,.34);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 40px 70px -30px rgba(0,0,0,.7)}
+.photo{position:absolute;inset:3.4% 2.6%;border-radius:calc(var(--u)*.55);overflow:hidden;background:#3b3029}
+.ph{position:absolute;inset:0;opacity:0;transition:opacity .9s ease}
+.ph.on{opacity:1}
+.ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 7s cubic-bezier(.2,.7,.2,1)}
+.ph.on img{transform:scale(1.02)}
+.photo::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(18,12,8,.55),rgba(18,12,8,.1) 65%,transparent),linear-gradient(0deg,rgba(18,12,8,.88) 0%,rgba(18,12,8,.6) 30%,transparent 62%)}
+.cap{position:absolute;left:5%;right:24%;bottom:7%;z-index:2}
+.cap>*{transition:opacity .55s ease,transform .7s cubic-bezier(.2,.85,.25,1),filter .6s ease}
+.cap>:nth-child(2){transition-delay:.08s}.cap>:nth-child(3){transition-delay:.18s}
+.cap.out>*{opacity:0;transform:translateY(14px);filter:blur(4px);transition-duration:.25s;transition-delay:0s}
+.cap small{display:block;font-size:max(11px,calc(var(--u)*.6));font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-l);margin-bottom:calc(var(--u)*.6)}
+.cap .headline{font-family:var(--serif);font-weight:500;font-size:calc(var(--u)*2.85);line-height:1.02;letter-spacing:-.005em}
+.cap .headline em{color:var(--gold-l)}
+.cap .headline .hp{display:block;margin-top:.4em;font-family:var(--sans);font-size:max(14px,calc(var(--u)*.95));font-weight:500;letter-spacing:.02em;color:var(--gold-l)}
+.cap .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:calc(var(--u)*1.2)}
+.cap .row a,.cap .row button{display:inline-flex;align-items:center;white-space:nowrap;height:max(36px,calc(var(--u)*2.3));padding:0 max(14px,calc(var(--u)*1.1));border-radius:999px;font-size:max(12px,calc(var(--u)*.72));font-weight:500;color:#fff;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.12);transition:background .2s,color .2s}
+.cap .row a:hover,.cap .row button:hover{background:rgba(255,255,255,.28)}
+.cap .row .s{background:#fff;color:#2b1f16;border-color:#fff}
+.cap .row .s:hover{background:var(--gold-l);border-color:var(--gold-l);color:#2b1f16}
+
+/* tabs hang along the window's top edge, rising to the right */
+.tabs{position:absolute;left:3%;bottom:100%;margin-bottom:calc(var(--u)*1.15);display:flex;align-items:flex-end;gap:calc(var(--u)*.9);transform:rotateZ(-4deg);transform-origin:0 100%}
+.tab{position:relative;flex:none;margin-bottom:calc(var(--u)*.35);height:calc(var(--u)*2.05);padding:0 calc(var(--u)*1.25);border-radius:999px;font-weight:500;font-size:max(10px,calc(var(--u)*.55));letter-spacing:.18em;text-transform:uppercase;color:var(--soft);transition:all .5s cubic-bezier(.3,1.25,.5,1)}
+.tab:hover{color:#fff;background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,0) 40%),var(--glass-hi)}
+.tab.on{height:calc(var(--u)*3.1);padding:0 calc(var(--u)*1.7);font-size:max(12px,calc(var(--u)*1));font-weight:600;letter-spacing:.12em;color:#fff;margin-bottom:0;background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,0) 40%),var(--glass-hi)}
+.tab .stem{position:absolute;left:50%;top:100%;width:calc(var(--u)*1.6);height:calc(var(--u)*1.25);transform:translateX(-50%) scaleY(0);transform-origin:top;background:var(--frame);border-left:1px solid var(--edge);border-right:1px solid var(--edge);transition:transform .35s .1s}
+.tab.on .stem{transform:translateX(-50%) scaleY(1)}
+
+/* tile wall: one turned plane, right side nearer */
+.wall{position:absolute;left:52.5%;top:5%;width:29%;height:86%;transform:rotateY(-24deg);transform-origin:0 50%;transform-style:preserve-3d}
+.tile{position:absolute;border-radius:calc(var(--u)*1.05);color:#fff;transform:translateZ(var(--z,0px));transition:transform .45s cubic-bezier(.25,1.3,.45,1),background .3s,opacity .4s}
+.pi{position:absolute;left:12%;right:12%;top:10%;bottom:30%;border-radius:calc(var(--u)*.6);overflow:hidden;display:grid;place-items:center}
+.pi img{width:100%;height:100%;object-fit:cover}
+.pi svg{width:56%;fill:none;stroke:var(--gold-l);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tile .lb{position:absolute;left:0;right:0;bottom:10%;text-align:center;font-size:max(11px,calc(var(--u)*.82));text-shadow:0 1px 5px rgba(0,0,0,.3)}
+.tile:hover,.tile:focus-visible{--z:calc(var(--u)*2.4);background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,0) 40%),var(--glass-hi)}
+.tile.lifted{opacity:0}
+
+/* popped card: frontal, overlaps the window's right edge */
+.pop{position:absolute;z-index:30;left:44%;top:44%;width:17%;height:30%;border-radius:calc(var(--u)*1.25);color:#fff;
+  background:linear-gradient(160deg,rgba(255,255,255,.18),rgba(255,255,255,0) 40%),var(--glass-hi);border:1px solid rgba(255,255,255,.38);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 40px 70px -28px rgba(0,0,0,.75);
+  transform-origin:0 0;will-change:transform;transform:translate3d(var(--ox,0px),var(--oy,0px),0)}
+.pop .pi{left:14%;right:14%;top:8%;bottom:40%}
+.pop .lb{position:absolute;left:0;right:0;bottom:17%;padding:0 8%;text-align:center;font-family:var(--serif);font-weight:600;font-size:calc(var(--u)*1.28);line-height:1.1}
+.pop .ct{position:absolute;left:0;right:0;bottom:7%;text-align:center;font-size:max(11px,calc(var(--u)*.8));font-weight:500;color:var(--gold-l)}
+.pop .arrow{position:absolute;right:7%;top:6%;width:calc(var(--u)*1.55);height:calc(var(--u)*1.55);fill:none;stroke:#fff;stroke-width:1.5;stroke-linecap:round;transition:transform .3s;z-index:2}
+.pop:hover .arrow{transform:translate(3px,-3px)}
+
+/* service strip */
+.promise{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-bottom:110px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.promise div{padding:44px 28px;border-right:1px solid var(--line)}
+.promise div:last-child{border-right:0}
+.promise h3{font-size:1.45rem;margin-bottom:8px}
+.promise h3::before{content:"";display:block;width:9px;height:9px;margin:0 0 20px 2px;transform:rotate(45deg);background:var(--gold-l)}
+.promise p{color:var(--muted);font-size:.95rem}
+
+/* newsletter */
+.letter{background:var(--sand);border-radius:32px;padding:72px 56px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.letter h2{font-size:clamp(2rem,3.4vw,3rem);margin:10px 0 12px}
+.letter p{color:var(--muted)}
+form.sub{display:flex;gap:10px;flex-wrap:wrap}
+form.sub input{flex:1;min-width:220px;height:54px;border-radius:999px;border:1px solid rgba(31,29,27,.25);background:#fff;padding:0 22px;font-size:1rem}
+form.sub input:focus{outline:2px solid var(--gold);outline-offset:2px}
+form.sub button{height:54px;padding:0 28px;border-radius:999px;background:var(--ink);color:var(--ivory);font-weight:600}
+.msg{margin-top:12px;font-size:.95rem;min-height:1.5em;color:var(--ink)}
+.msg.err{color:#8A2E1C}
+
+footer{padding:64px 0 40px;font-size:.92rem;color:var(--muted)}
+.foot{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+footer h4{color:var(--ink);font-size:.9rem;margin-bottom:12px}
+footer ul{list-style:none;display:grid;gap:8px}
+footer a:hover{color:var(--gold)}
+.legal{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:.85rem}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);background:var(--ink);color:var(--ivory);padding:14px 22px;border-radius:999px;font-size:.95rem;transition:transform .5s cubic-bezier(.22,1,.36,1),visibility 0s .5s;visibility:hidden;z-index:50}
+.toast.show{transform:translate(-50%,0);visibility:visible;transition-delay:0s}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1100px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:1080px){
+  nav.main{display:none}
+  .menu-btn{display:flex}
+  .mobile-nav{display:grid;gap:4px;position:absolute;left:0;right:0;top:72px;background:var(--ivory);border-bottom:1px solid var(--line);padding:12px 20px 20px;transform:translateY(-8px);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
+  .menu-open .mobile-nav{opacity:1;transform:none;pointer-events:auto}
+  .mobile-nav a{padding:14px 0;border-bottom:1px solid var(--line);font-size:1.05rem}
+}
+@media (max-width:900px){
+  .craft-grid,.letter{grid-template-columns:1fr}
+  .promise{grid-template-columns:1fr}
+  .promise div{border-right:0;border-bottom:1px solid var(--line)}
+  .foot{grid-template-columns:1fr 1fr}
+  .craft{margin:0 10px;border-radius:26px}
+  .letter{padding:48px 26px}
+  /* hero: flatten the 3D scene into a stacked layout */
+  .hero{height:auto;min-height:0;container-type:normal;padding:28px 0 48px}
+  .scene{position:relative;left:auto;top:auto;transform:none;width:min(560px,calc(100% - 40px));height:auto;margin:0 auto;--u:12px;perspective:none}
+  .plane{position:relative;transform:none!important}
+  .win{position:relative;left:auto;top:auto;width:100%;height:auto;aspect-ratio:4/5;transform:none;margin-top:60px}
+  .tabs{transform:none;left:4%}
+  .cap{right:5%}
+  .cap .headline{font-size:clamp(1.9rem,8vw,2.7rem)}
+  .wall{position:relative;left:auto;top:auto;width:100%;height:auto;transform:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+  .tile{position:relative;left:auto!important;top:auto!important;width:auto!important;height:auto!important;aspect-ratio:1/1.05}
+  .tile.lifted{opacity:1}
+  .tile.cur{background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,0) 40%),var(--glass-hi)}
+  .pop,.corner{display:none}
+  .autoplay{right:20px;bottom:12px}
+}
+@media (max-width:600px){
+  section{padding:80px 0}
+  .wrap{width:calc(100% - 32px)}
+  .grid{grid-template-columns:1fr;gap:18px}
+  .bag-btn span.t{display:none}
+  .logo{font-size:clamp(1.35rem,6.4vw,1.7rem)}
+  .bag-btn{padding:0 12px 0 11px;gap:7px}
+  .scene{width:calc(100% - 32px)}
+  .tab{padding:0 10px;letter-spacing:.1em}
+  .tab.on{padding:0 14px}
+}
+/* showroom polish: entrance, card shine, socket tile, timer bar, gold dust */
+.dust{position:absolute;bottom:-10px;width:var(--s,3px);height:var(--s,3px);border-radius:50%;background:rgba(255,216,150,.85);box-shadow:0 0 10px 2px rgba(255,196,110,.45);opacity:0;animation:dust var(--t,12s) linear var(--d,0s) infinite}
+@keyframes dust{0%{transform:translate3d(0,0,0);opacity:0}12%{opacity:var(--o,.7)}85%{opacity:var(--o,.7)}100%{transform:translate3d(var(--x,20px),-105vh,0);opacity:0}}
+.pop{overflow:hidden}
+.pop::before{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(255,240,210,.38) 50%,transparent 65%);transform:translateX(-130%)}
+.pop.shine::before{animation:shine 1.1s cubic-bezier(.3,.6,.3,1) .25s}
+@keyframes shine{to{transform:translateX(130%)}}
+.pop .pi{box-shadow:0 14px 26px -16px rgba(0,0,0,.7)}
+.pop .ct{letter-spacing:.04em;font-variant-numeric:lining-nums}
+.tile .pi img,.pop .pi img{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.tile:hover .pi img{transform:scale(1.08)}
+.tile .lb{letter-spacing:.06em}
+.autoplay{overflow:hidden}
+.autoplay .ap-bar{position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--gold-l);transform:scaleX(0);transform-origin:0 50%}
+@keyframes apFill{to{transform:scaleX(1)}}
+@media (min-width:901px){
+  .tile.lifted{opacity:1;background:transparent;border:1px dashed rgba(217,180,90,.55);box-shadow:inset 0 0 30px rgba(217,180,90,.12)}
+  .tile.lifted>*{opacity:0}
+  .tile>*{transition:opacity .35s}
+  .tile.cur:not(.lifted){box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 0 0 1px rgba(217,180,90,.6),0 24px 50px -26px rgba(0,0,0,.65)}
+  /* entrance: window swings in, tabs drop, tiles rise one by one, then the card lands */
+  .hero.intro .win{animation:winIn 1.3s cubic-bezier(.2,.8,.2,1) both}
+  .hero.intro .tab{animation:tabIn .8s cubic-bezier(.3,1.3,.5,1) both;animation-delay:calc(.55s + var(--i,0)*.09s)}
+  .hero.intro .tile{animation:tileIn 1s cubic-bezier(.2,.85,.25,1) both;animation-delay:calc(.35s + var(--i,0)*.1s)}
+  .hero.intro .pop{animation:popIn 1s cubic-bezier(.2,.9,.25,1.15) 1.1s both}
+  .hero.intro .cap>*{animation:capIn .9s cubic-bezier(.2,.85,.25,1) both;animation-delay:calc(.8s + var(--i,0)*.1s)}
+  .hero.intro .corner,.hero.intro .autoplay{animation:fadeIn 1s ease 1.4s both}
+}
+@keyframes winIn{from{opacity:0;transform:rotateY(-24deg) rotateZ(-.8deg) translate3d(-60px,30px,-120px)}to{opacity:1;transform:rotateY(-7deg) rotateZ(-.8deg)}}
+@keyframes tabIn{from{opacity:0;transform:translateY(-18px)}to{opacity:1;transform:none}}
+@keyframes tileIn{from{opacity:0;transform:translateZ(-160px) translateY(40px)}to{opacity:1;transform:translateZ(0)}}
+@keyframes popIn{from{opacity:0;transform:translate3d(0,50px,0) scale(.86)}to{opacity:1;transform:translate3d(var(--ox,0px),var(--oy,0px),0)}}
+@keyframes capIn{from{opacity:0;transform:translateY(16px);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+@keyframes fadeIn{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Swarnabharanam Jewelry Store home">Swarnabharanam<span>.</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="#collection" data-filter="bridal">Bridal Sets</a>
+      <a href="#collection" data-filter="necklaces">Necklace Sets</a>
+      <a href="#collection" data-filter="bangles">Bangles</a>
+      <a href="#collection" data-filter="earrings">Jhumkas &amp; Earrings</a>
+      <a href="#collection" data-filter="rings">Rings</a>
+      <a href="#collection" data-filter="gifts">Gifting</a>
+      <a href="#craft">Our Craft</a>
+    </nav>
+    <button type="button" class="bag-btn" id="bagBtn" aria-label="Open bag, 0 items" aria-controls="cart" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg><span class="t">Bag</span><b id="count">0</b></button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span></button>
+  </div>
+  <nav class="mobile-nav wrap" id="mnav" aria-label="Mobile">
+    <a href="#collection" data-filter="bridal">Bridal Sets</a>
+    <a href="#collection" data-filter="necklaces">Necklace Sets</a>
+    <a href="#collection" data-filter="bangles">Bangles</a>
+    <a href="#collection" data-filter="earrings">Jhumkas &amp; Earrings</a>
+    <a href="#collection" data-filter="rings">Rings</a>
+    <a href="#collection" data-filter="gifts">Gifting</a>
+    <a href="#craft">Our Craft</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero intro" id="showroom" aria-labelledby="showroom-title">
+    <h1 id="showroom-title" class="sr">Swarnabharanam Jewelry Store: gold made to be worn every day</h1>
+    <div class="room" id="room" aria-hidden="true"></div><div class="shade" aria-hidden="true"></div>
+    <p class="corner l">Bridal, temple and everyday gold</p>
+    <button type="button" class="autoplay" id="autoBtn" aria-pressed="false"><i class="ap-bar" aria-hidden="true"></i><svg viewBox="0 0 16 16" aria-hidden="true"><path class="i-pause" d="M5 3v10M11 3v10"/><path class="i-play" d="M5 3l8 5-8 5z"/></svg><span>Pause</span></button>
+
+    <div class="scene">
+      <div class="plane" id="plane">
+        <div class="win">
+          <div class="tabs" id="tabs" aria-label="Featured stories"></div>
+          <div class="frame"></div>
+          <div class="photo">
+            <div class="ph on" data-src="assets/bangles-classic-gold-set.webp"><img src="assets/bangles-classic-gold-set.webp" alt="Slim gold bangles, some high-polish and some textured, on a beige plinth"></div>
+            <div class="cap" id="cap"><small id="kick"></small><p class="headline" id="head"></p><div class="row" id="capRow"></div></div>
+          </div>
+        </div>
+        <div class="wall" id="wall" aria-label="Shop by category"></div>
+      </div>
+      <button class="pop" id="pop" aria-label="Open category"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg><span class="pi"></span><span class="lb"></span><span class="ct"></span></button>
+    </div>
+  </section>
+
+  <section id="collection" aria-labelledby="col-title">
+    <div class="wrap">
+      <div class="head reveal">
+        <div>
+          <p class="eyebrow">The collection</p>
+          <h2 id="col-title">Pieces to keep</h2>
+        </div>
+        <a href="#collection" data-filter="all">View all pieces</a>
+      </div>
+      <div class="chips reveal" role="group" aria-label="Filter by category">
+        <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="chip" data-filter="rings" aria-pressed="false">Rings</button>
+        <button type="button" class="chip" data-filter="necklaces" aria-pressed="false">Necklaces</button>
+        <button type="button" class="chip" data-filter="earrings" aria-pressed="false">Earrings</button>
+        <button type="button" class="chip" data-filter="bangles" aria-pressed="false">Bangles</button>
+        <button type="button" class="chip" data-filter="bridal" aria-pressed="false">Bridal</button>
+        <button type="button" class="chip" data-filter="gifts" aria-pressed="false">Gifts</button>
+      </div>
+      <div class="grid">
+        <article class="card reveal" data-cat="rings">
+          <div class="pic"><img src="assets/03ea5ed7-361a-43b0-9385-7654bf6310a0.webp" alt="Gold solitaire ring with a small diamond on a stone plinth" loading="lazy"></div>
+          <div class="body">
+            <p class="eyebrow">Rings</p>
+            <h3>Solitaire Gold Ring</h3>
+            <p class="mat">18ct gold, diamond</p>
+            <p class="d">A fine band with a four-claw setting that lets a single diamond catch the light.</p>
+            <div class="row"><div class="price">₹48,500</div><button class="add" data-name="Solitaire Gold Ring">Add to bag</button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="necklaces">
+          <div class="pic sq"><img src="assets/necklace-gold-blossom-set.webp" style="object-position:42% 50%" alt="Gold necklace of flowers and textured leaves on curving vines, ending in a filigree drop, on an ivory bust beside matching drop earrings" loading="lazy"></div>
+          <div class="body">
+            <p class="eyebrow">Necklaces</p>
+            <h3>Gold Blossom Necklace Set</h3>
+            <p class="mat">Gold, necklace and drop earrings</p>
+            <p class="d">A curving vine of gold flowers and textured leaves that ends in a filigree drop, with matching earrings.</p>
+            <div class="row"><div class="price">₹1,42,000</div><button class="add" data-name="Gold Blossom Necklace Set">Add to bag</button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="necklaces">
+          <div class="pic"><img src="assets/c5a58ede-4a16-46d8-bd6d-43eb90b51cb1.webp" alt="Fine gold chain with a small pearl pendant on dark slate" loading="lazy"></div>
+          <div class="body">
+            <p class="eyebrow">Necklaces</p>
+            <h3>Pearl Drop Pendant</h3>
+            <p class="mat">Gold chain, pearl</p>
+            <p class="d">A single freshwater pearl on a fine gold chain, light enough to layer or wear alone.</p>
+            <div class="row"><div class="price">₹24,900</div><button class="add" data-name="Pearl Drop Pendant">Add to bag</button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="earrings">
+          <div class="pic sq"><img src="assets/earrings-pearl-jhumkas.webp" style="object-position:50% 45%" alt="Gold jhumka earrings with flower-shaped studs of white stones around a red centre stone, domed bells set with white stones and a fringe of pearls" loading="lazy"></div>
+          <div class="body">
+            <p class="eyebrow">Earrings</p>
+            <h3>Pearl Jhumka Earrings</h3>
+            <p class="mat">Gold, white and red stones, pearls</p>
+            <p class="d">Flower studs with a red centre stone, holding domed jhumkas set with sparkling stones and edged in pearl drops.</p>
+            <div class="row"><div class="price">₹78,000</div><button class="add" data-name="Pearl Jhumka Earrings">Add to bag</button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="earrings">
+          <div class="pic"><img src="assets/a5afae2c-067a-4d11-87ec-cfbc02629b68.webp" alt="Gold teardrop earrings set with blue sapphires on a sand-coloured surface" loading="lazy"></div>
+          <div class="body">
+            <p class="eyebrow">Earrings</p>
+            <h3>Sapphire Teardrop Earrings</h3>
+            <p class="mat">Gold, sapphire</p>
+            <p class="d">Open gold teardrops framing deep blue sapphires, made to move gently when you do.</p>
+            <div class="row"><div class="price">₹62,000</div><button class="add" data-name="Sapphire Teardrop Earrings">Add to bag</button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="bangles">
+          <div class="pic sq"><img src="assets/bangles-lakshmi-temple-pair.webp" style="object-position:50% 30%" alt="A pair of wide gold temple bangles showing Goddess Lakshmi on a lotus between elephants, set with red and green stones" loading="lazy"></div>
+          <div class="body">
+            <p class="eyebrow">Bangles</p>
+            <h3>Lakshmi Temple Bangles</h3>
+            <p class="mat">Gold, red and green stones</p>
+            <p class="d">A pair of wide temple bangles with Goddess Lakshmi on a lotus, flanked by elephants and stone-set flowers.</p>
+            <div class="row"><div class="price">₹2,85,000</div><button class="add" data-name="Lakshmi Temple Bangles">Add to bag</button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="bangles">
+          <div class="pic sq"><img src="assets/bangles-classic-gold-set.webp" style="object-position:50% 50%" alt="Seven slim gold bangles, some high-polish and some with a fine textured or chevron finish, on a beige plinth" loading="lazy"></div>
+          <div class="body">
+            <p class="eyebrow">Bangles</p>
+            <h3>Classic Gold Bangle Set</h3>
+            <p class="mat">Gold, polished and textured</p>
+            <p class="d">Seven slim bangles that mix high polish with fine sparkle and chevron finishes, made to stack every day.</p>
+            <div class="row"><div class="price">₹1,65,000</div><button class="add" data-name="Classic Gold Bangle Set">Add to bag</button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="bangles">
+          <div class="pic sq"><img src="assets/bangles-engraved-gold-stack.webp" style="object-position:50% 55%" alt="A stack of six gold bangles with twisted, beaded, flower-engraved and petal-pattern designs on a cream stand" loading="lazy"></div>
+          <div class="body">
+            <p class="eyebrow">Bangles</p>
+            <h3>Engraved Gold Bangle Stack</h3>
+            <p class="mat">Gold, engraved</p>
+            <p class="d">Six bangles in twisted, beaded, star-engraved and petal patterns, made to be worn together or apart.</p>
+            <div class="row"><div class="price">₹2,10,000</div><button class="add" data-name="Engraved Gold Bangle Stack">Add to bag</button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="bridal">
+          <div class="pic sq"><img src="assets/bridal-antique-gold-set.webp" alt="Layered antique gold bridal necklace with floral medallions and bead fringes, with matching jhumka earrings, on an ivory display bust" loading="lazy"></div>
+          <div class="body">
+            <p class="eyebrow">Bridal</p>
+            <h3>Antique Gold Bridal Set</h3>
+            <p class="mat">Gold, necklace and jhumkas</p>
+            <p class="d">A layered necklace of floral medallions and gold bead fringes, with matching jhumka earrings.</p>
+            <div class="row"><div class="price">₹6,45,000</div><button class="add" data-name="Antique Gold Bridal Set">Add to bag</button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="bridal">
+          <div class="pic sq"><img src="assets/bridal-peacock-ruby-set.webp" alt="Gold peacock necklace set with red and green stones and a large red teardrop centre stone, with matching earrings, on a beige display bust" loading="lazy"></div>
+          <div class="body">
+            <p class="eyebrow">Bridal</p>
+            <h3>Peacock Ruby Necklace Set</h3>
+            <p class="mat">Gold, red and green stones</p>
+            <p class="d">Carved gold peacocks set with red and green stones around a teardrop centrepiece, with matching earrings.</p>
+            <div class="row"><div class="price">₹4,95,000</div><button class="add" data-name="Peacock Ruby Necklace Set">Add to bag</button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="bridal">
+          <div class="pic sq"><img src="assets/bridal-lakshmi-temple-set.webp" alt="Gold temple necklace showing Goddess Lakshmi seated on a lotus between elephants and peacocks, with matching jhumka earrings" loading="lazy"></div>
+          <div class="body">
+            <p class="eyebrow">Bridal</p>
+            <h3>Lakshmi Temple Necklace Set</h3>
+            <p class="mat">Gold, red and green stones</p>
+            <p class="d">A temple-style necklace with Goddess Lakshmi on a lotus, framed by elephants and peacocks, with jhumkas to match.</p>
+            <div class="row"><div class="price">₹5,60,000</div><button class="add" data-name="Lakshmi Temple Necklace Set">Add to bag</button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="gifts">
+          <div class="pic sq"><img src="assets/gift-gold-leaf-set.webp" alt="Modern gold necklace of twisting leaf shapes set with small diamonds, with matching drop earrings, on a blush background" loading="lazy"></div>
+          <div class="body">
+            <p class="eyebrow">Gifts</p>
+            <h3>Gold Leaf Necklace Set</h3>
+            <p class="mat">Gold, diamonds</p>
+            <p class="d">Light, twisting gold leaves edged with small diamonds, with matching drop earrings. An easy piece to give.</p>
+            <div class="row"><div class="price">₹1,18,000</div><button class="add" data-name="Gold Leaf Necklace Set">Add to bag</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sh" id="hero" aria-labelledby="hero-title">
+    <div class="sh-strip" id="shStrip" role="img" aria-label="Seven Swarnabharanam jewelry photographs opening from a single stack into a row: bridal sets, temple pieces and gold bangles"></div>
+    <p class="sh-label">Bridal · Temple · Everyday gold</p>
+    <div class="sh-acts">
+      <a class="sh-btn" href="#craft">Our craft</a>
+      <a class="sh-btn ink" href="#collection" data-filter="all">Shop the collection</a>
+    </div>
+    <h2 class="sh-h" id="hero-title"><span>Gold made for </span><span>every <em>celebration.</em></span></h2>
+    <p class="sh-p" id="shP"><span>Bridal sets, temple pieces and everyday bangles, </span><span>shaped, set and polished in our workshop </span><span>for the days you will want to remember.</span></p>
+    <div class="sh-mq" role="img" aria-label="Bridal, temple, bangles and everyday gold"><div class="sh-track" id="shTrack" aria-hidden="true"></div></div>
+  </section>
+
+  <div class="promise wrap reveal" aria-label="Our promises">
+    <div><h3>Ethically sourced</h3><p>We work with stones and gold we can trace, and we tell you where each piece comes from.</p></div>
+    <div><h3>Made to order</h3><p>Every piece is finished by hand in small batches, so each one is checked before it leaves us.</p></div>
+    <div><h3>Easy returns</h3><p>If a piece isn't right, send it back within the return window for a full refund or exchange.</p></div>
+  </div>
+
+  <section id="craft" class="craft" aria-labelledby="craft-title">
+    <div class="wrap craft-grid">
+      <div class="reveal">
+        <p class="eyebrow" style="color:var(--gold-l)">Our craft</p>
+        <h2 id="craft-title">From a sketch to a piece you'll wear for years.</h2>
+        <p>Each Swarnabharanam design begins on paper and is shaped, set and polished in our workshop. We keep the process simple so the gold and the stones do the talking.</p>
+        <ol class="steps">
+          <li><b>01</b><span>We sketch each design and refine its proportions until the balance feels right.</span></li>
+          <li><b>02</b><span>Our jewelers cast, shape and set every stone by hand.</span></li>
+          <li><b>03</b><span>Each piece is polished, checked and packed in a box you'll want to keep.</span></li>
+        </ol>
+      </div>
+      <div class="pic reveal">
+        <img src="assets/bridal-antique-gold-set.webp" alt="Close view of a layered antique gold bridal necklace with floral medallions and bead fringes" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="letter" class="wrap" aria-labelledby="letter-title" style="padding-top:110px">
+    <div class="letter reveal">
+      <div>
+        <p class="eyebrow">Journal</p>
+        <h2 id="letter-title">New pieces, first.</h2>
+        <p>Be the first to hear about new collections and small-batch releases. One email a month, never more.</p>
+      </div>
+      <div>
+        <form class="sub" id="subForm" novalidate>
+          <label for="email" class="sr">Email address</label>
+          <input id="email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+          <button type="submit">Subscribe</button>
+        </form>
+        <p class="msg" id="subMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="logo" style="color:var(--ink)">Swarnabharanam<span>.</span></div>
+        <p style="margin-top:12px;max-width:300px">Fine gold and gemstone jewelry, designed to be worn every day.</p>
+      </div>
+      <div><h4>Shop</h4><ul><li><a href="#collection" data-filter="bridal">Bridal Sets</a></li><li><a href="#collection" data-filter="necklaces">Necklace Sets</a></li><li><a href="#collection" data-filter="bangles">Bangles</a></li><li><a href="#collection" data-filter="earrings">Jhumkas &amp; Earrings</a></li><li><a href="#collection" data-filter="rings">Rings</a></li><li><a href="#collection" data-filter="gifts">Gifting</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="#top">Returns</a></li><li><a href="#top">Shipping</a></li><li><a href="#top">Care guide</a></li></ul></div>
+      <div><h4>Swarnabharanam</h4><ul><li><a href="#craft">Our craft</a></li><li><a href="#letter">Journal</a></li><li><a href="#top">Contact</a></li></ul></div>
+    </div>
+    <p class="legal">© Swarnabharanam Jewelry Store. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="cart-veil" id="cartVeil" data-cart-close></div>
+<aside class="cart" id="cart" role="dialog" aria-modal="true" aria-labelledby="cartTitle" inert>
+  <div class="cart-head">
+    <h2 id="cartTitle">Your bag<span id="cartN"></span></h2>
+    <button type="button" class="cart-x" data-cart-close aria-label="Close bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <ul class="cart-list" id="cartList"></ul>
+  <div class="cart-empty" id="cartEmpty">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg>
+    <h3>Your bag is empty</h3>
+    <p>Bridal sets, temple bangles and everyday gold are waiting in the collection.</p>
+    <a class="btn-dark" href="#collection" data-filter="all" data-cart-close>Browse the collection</a>
+  </div>
+  <div class="cart-foot" id="cartFoot">
+    <div class="cart-sum"><span>Subtotal</span><strong id="cartSub">₹0</strong></div>
+    <p class="cart-fine">Shipping and taxes are worked out at checkout.</p>
+    <button type="button" class="btn-dark" id="checkout">Checkout</button>
+    <button type="button" class="btn-line" data-cart-close>Continue shopping</button>
+  </div>
+</aside>
+
+<script>
+(function(){
+  var btn=document.getElementById('menuBtn'), hdr=document.getElementById('top');
+  btn.addEventListener('click',function(){
+    var open=hdr.classList.toggle('menu-open');
+    btn.setAttribute('aria-expanded',open);
+    btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+  });
+  document.querySelectorAll('#mnav a').forEach(function(a){
+    a.addEventListener('click',function(){hdr.classList.remove('menu-open');btn.setAttribute('aria-expanded','false');});
+  });
+
+  var count=0, countEl=document.getElementById('count'), toast=document.getElementById('toast'), tt;
+  function showToast(text){
+    toast.textContent=text; toast.classList.add('show');
+    clearTimeout(tt); tt=setTimeout(function(){toast.classList.remove('show');},2600);
+  }
+  /* ---- cart: items are {name, qty}; details come from the collection cards ---- */
+  var KEY='swarnabharanam-bag', bag=[];
+  try{bag=JSON.parse(localStorage.getItem(KEY))||[];}catch(err){bag=[];}
+  var CAT={};
+  document.querySelectorAll('#collection .card').forEach(function(c){
+    var name=c.querySelector('h3').textContent, price=c.querySelector('.price').textContent;
+    CAT[name]={name:name,price:+price.replace(/[^\d]/g,''),mat:c.querySelector('.mat').textContent,src:c.querySelector('img').getAttribute('src')};
+  });
+  bag=bag.filter(function(i){return CAT[i.name]&&i.qty>0;});
+  var rupees=function(n){return '₹'+n.toLocaleString('en-IN');};
+  var esc=function(t){return t.replace(/[&<>"]/g,function(ch){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch];});};
+  var cart=document.getElementById('cart'), bagBtn=document.getElementById('bagBtn'), list=document.getElementById('cartList'),
+      empty=document.getElementById('cartEmpty'), foot=document.getElementById('cartFoot'), lastFocus=null;
+
+  function render(){
+    var n=0, sum=0;
+    list.innerHTML=bag.map(function(i){
+      var p=CAT[i.name], nm=esc(p.name); n+=i.qty; sum+=p.price*i.qty;
+      return '<li class="ci" data-name="'+nm+'"><img src="'+p.src+'" alt=""><div><p class="ci-name">'+nm+'</p><p class="ci-mat">'+esc(p.mat)+'</p>'+
+        '<div class="qty"><button type="button" data-q="-1" aria-label="One fewer '+nm+'">&minus;</button><span>'+i.qty+'</span><button type="button" data-q="1" aria-label="One more '+nm+'">+</button></div></div>'+
+        '<div class="ci-right"><p class="ci-price">'+rupees(p.price*i.qty)+'</p><button type="button" class="ci-rm" data-rm>Remove</button></div></li>';
+    }).join('');
+    var has=bag.length>0;
+    list.hidden=!has; foot.hidden=!has; empty.hidden=has;
+    document.getElementById('cartN').textContent=has?'('+n+')':'';
+    document.getElementById('cartSub').textContent=rupees(sum);
+    countEl.textContent=n;
+    bagBtn.setAttribute('aria-label','Open bag, '+n+(n===1?' item':' items'));
+    try{localStorage.setItem(KEY,JSON.stringify(bag));}catch(err){}
+  }
+  function openCart(){
+    lastFocus=document.activeElement;
+    document.documentElement.classList.add('cart-open'); document.documentElement.style.overflow='hidden';
+    cart.inert=false; bagBtn.setAttribute('aria-expanded','true');
+    setTimeout(function(){cart.querySelector('.cart-x').focus();},60);
+  }
+  function closeCart(){
+    if(!document.documentElement.classList.contains('cart-open')) return;
+    document.documentElement.classList.remove('cart-open'); document.documentElement.style.overflow='';
+    cart.inert=true; bagBtn.setAttribute('aria-expanded','false');
+    if(lastFocus&&lastFocus.focus&&!lastFocus.closest('#cart')) lastFocus.focus({preventScroll:true});
+  }
+  bagBtn.addEventListener('click',openCart);
+  document.addEventListener('keydown',function(e){
+    if(!document.documentElement.classList.contains('cart-open')) return;
+    if(e.key==='Escape'){closeCart();return;}
+    if(e.key==='Tab'){ /* keep focus inside the open drawer */
+      var f=[].filter.call(cart.querySelectorAll('button,a[href]'),function(el){return el.offsetParent!==null;});
+      if(!f.length) return;
+      if(e.shiftKey&&document.activeElement===f[0]){e.preventDefault();f[f.length-1].focus();}
+      else if(!e.shiftKey&&document.activeElement===f[f.length-1]){e.preventDefault();f[0].focus();}
+    }
+  });
+  cart.addEventListener('click',function(e){
+    var li=e.target.closest('.ci'); if(!li) return;
+    var item=bag.filter(function(i){return i.name===li.dataset.name;})[0]; if(!item) return;
+    var q=e.target.closest('[data-q]');
+    if(q){item.qty+=+q.dataset.q; if(item.qty<1) bag.splice(bag.indexOf(item),1);}
+    else if(e.target.closest('[data-rm]')) bag.splice(bag.indexOf(item),1);
+    else return;
+    render();
+    var again=list.querySelector('.ci[data-name="'+CSS.escape(item.name)+'"] [data-q="'+(q?q.dataset.q:'1')+'"]');
+    (again||cart.querySelector('.cart-x')).focus();
+  });
+  document.getElementById('checkout').addEventListener('click',function(){showToast('Checkout is not set up yet');});
+  document.addEventListener('click',function(e){if(e.target.closest('[data-cart-close]')) closeCart();});
+
+  /* delegated, so buttons the hero creates later work too */
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('.add,[data-add]'); if(!b) return;
+    var name=b.getAttribute('data-name'); if(!CAT[name]) return;
+    var item=bag.filter(function(i){return i.name===name;})[0];
+    if(item) item.qty++; else bag.push({name:name,qty:1});
+    render();
+    countEl.classList.remove('bump'); void countEl.offsetWidth; countEl.classList.add('bump');
+    openCart();
+  });
+  render();
+
+  var form=document.getElementById('subForm'), email=document.getElementById('email'), msg=document.getElementById('subMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      msg.textContent='Please enter a valid email address.'; msg.className='msg err'; email.setAttribute('aria-invalid','true'); email.focus(); return;
+    }
+    msg.textContent='Thank you. You are on the list for new pieces.'; msg.className='msg';
+    email.value=''; email.removeAttribute('aria-invalid');
+  });
+
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){en.target.classList.add('in'); io.unobserve(en.target);} });
+    },{threshold:.15});
+    els.forEach(function(el){io.observe(el);});
+  } else {
+    els.forEach(function(el){el.classList.add('in');});
+  }
+})();
+
+/* ---------- collection filter ---------- */
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('#collection .card')), chips=[].slice.call(document.querySelectorAll('.chip'));
+  function filter(cat){
+    cards.forEach(function(c){c.hidden=!(cat==='all'||c.dataset.cat===cat);});
+    chips.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.filter===cat);});
+  }
+  document.addEventListener('click',function(e){var el=e.target.closest('[data-filter]');if(el)filter(el.dataset.filter);});
+})();
+
+/* ---------- hero: seven photos open from one stack, then spread into a stepped row ---------- */
+(function(){
+  var stage=document.getElementById('hero'), strip=document.getElementById('shStrip'); if(!stage||!strip) return;
+  var LOOP=7, FPS=30;
+
+  /* measured curves, sampled per track-frame */
+  var MASK={f0:13,v:[0.205,0.246,0.313,0.3972,0.4714,0.5394,0.5949,0.6413,0.6815,0.7169,0.7495,0.7758,0.7973,0.8188,0.8375,0.8562,
+    0.8715,0.8839,0.8978,0.9117,0.9196,0.9304,0.9394,0.9457,0.9536,0.9581,0.9643,0.9706,0.9751,0.9796,0.983,0.9876,0.9876,0.9921,
+    0.9921,0.9921,0.9969,0.9983,0.9983,0.9983,0.9983,0.9997,1,1]};
+  var SPREAD={f0:39,v:[0,0.0006,0.0019,0.0045,0.0096,0.0173,0.0269,0.0398,0.0564,0.0783,0.1078,0.1469,0.2014,0.2811,0.3867,0.4989,
+    0.5903,0.6587,0.7124,0.7553,0.7908,0.8198,0.8449,0.867,0.8857,0.9025,0.9164,0.9285,0.9402,0.9502,0.9576,0.9658,0.9719,0.9779,
+    0.9827,0.9866,0.99,0.9931,0.9952,0.997,0.9983,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]};
+  /* Fritsch–Carlson monotone cubic tangents, unit spacing */
+  function prep(c){
+    var y=c.v,n=y.length,d=[],m=[],i;
+    for(i=0;i<n-1;i++) d.push(y[i+1]-y[i]);
+    m[0]=d[0]; m[n-1]=d[n-2];
+    for(i=1;i<n-1;i++) m[i]=d[i-1]*d[i]<=0?0:(d[i-1]+d[i])/2;
+    for(i=0;i<n-1;i++){
+      if(d[i]===0){m[i]=0;m[i+1]=0;continue;}
+      var a=m[i]/d[i],b=m[i+1]/d[i],s=a*a+b*b;
+      if(s>9){var t=3/Math.sqrt(s);m[i]=t*a*d[i];m[i+1]=t*b*d[i];}
+    }
+    c.m=m;
+  }
+  function at(c,f){
+    var y=c.v,x=f-c.f0,n=y.length;
+    if(x<=0) return y[0]; if(x>=n-1) return y[n-1];
+    var i=Math.floor(x),t=x-i,t2=t*t,t3=t2*t;
+    return (2*t3-3*t2+1)*y[i]+(t3-2*t2+t)*c.m[i]+(-2*t3+3*t2)*y[i+1]+(t3-t2)*c.m[i+1];
+  }
+  prep(MASK); prep(SPREAD);
+
+  /* cards: end rectangles in a 1440 × 900 frame, delays, stacking, crop focus; photos come from the product cards */
+  var DEF=[
+    {k:'L3',name:'Classic Gold Bangle Set',     r:[-169,36,196,498],  md:-16,sd:0,z0:1,z1:1,fx:1,  fy:.55,fw:.5},
+    {k:'R3',name:'Gold Leaf Necklace Set',      r:[1404,1609,195,499],md:-12,sd:0,z0:2,z1:2,fx:0,  fy:.45,fw:.5},
+    {k:'L1',name:'Lakshmi Temple Bangles',      r:[292,562,154,534],  md:-8, sd:2,z0:3,z1:5,fx:.45,fy:.5, fw:.47},
+    {k:'R2',name:'Lakshmi Temple Necklace Set', r:[1160,1393,177,514],md:-8, sd:1,z0:4,z1:4,fx:.5, fy:.4, fw:.5},
+    {k:'R1',name:'Peacock Ruby Necklace Set',   r:[878,1148,154,534], md:-8, sd:2,z0:5,z1:6,fx:.5, fy:.45,fw:.5},
+    {k:'L2',name:'Engraved Gold Bangle Stack',  r:[48,280,175,513],   md:-4, sd:1,z0:6,z1:3,fx:.5, fy:.55,fw:.5,mirror:true},
+    {k:'C', name:'Antique Gold Bridal Set',     r:[574,866,120,566],  md:0,  sd:0,z0:7,z1:7,fx:.5, fy:.4, fw:.4}
+  ];
+  var srcOf={};
+  document.querySelectorAll('#collection .card').forEach(function(c){srcOf[c.querySelector('h3').textContent]=c.querySelector('img').getAttribute('src');});
+  var cards=DEF.filter(function(d){return srcOf[d.name];}).map(function(d){
+    var el=document.createElement('div'); el.className='sh-card';
+    var img=new Image(); img.alt=''; img.decoding='async'; img.src=srcOf[d.name];
+    el.appendChild(img); strip.appendChild(el);
+    d.el=el; d.img=img; return d;
+  });
+
+  var W=0,H=0,tier='wide',kx=1,ky=1,cy=0,ends=[],ready=false,start=0,raf=0,visible=true;
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)');
+  var acts=stage.querySelector('.sh-acts'), h1=stage.querySelector('.sh-h'), para=document.getElementById('shP'), track=document.getElementById('shTrack');
+
+  function layout(){
+    W=stage.clientWidth; H=stage.clientHeight; if(!W||!H) return;
+    tier=(H<=500&&W>H)?'short':(W<1.15*H||W<760)?'stack':'wide';
+    stage.classList.toggle('t-short',tier==='short'); stage.classList.toggle('t-stack',tier==='stack');
+    var u=Math.min(W/1440,H/900); stage.style.setProperty('--u',u+'px');
+    h1.style.bottom=''; para.style.bottom='';
+    var gap=Math.max(10,.022*H), top, bot;
+    function fit(k){return Math.max(k,Math.min(W/2188,1.3*k));}
+    if(tier==='stack'){
+      para.style.bottom=(56+gap)+'px';
+      h1.style.bottom=(56+gap+para.offsetHeight+.85*gap)+'px';
+      top=acts.offsetTop+acts.offsetHeight+.6*gap;
+      bot=h1.offsetTop-1.1*gap;
+      ky=kx=Math.max(0,Math.min((bot-top)/446,.68*W/292));
+    } else if(tier==='short'){
+      top=54; bot=Math.min(h1.offsetTop,para.offsetTop)-10;
+      ky=Math.max(0,(bot-top)/446); kx=fit(ky);
+    } else {
+      top=120*u; bot=H-334*u;
+      ky=Math.min((bot-top)/446,1.25*u); kx=fit(ky);
+    }
+    cy=(top+bot)/2;
+    ends=cards.map(function(c){
+      var l=W/2+(c.r[0]-720)*kx, r=W/2+(c.r[1]-720)*kx;
+      if(c.k==='L3') l=Math.min(l,-4);
+      if(c.k==='R3') r=Math.max(r,W+4);
+      return {w:r-l,h:(c.r[3]-c.r[2])*ky,x:(l+r)/2,y:cy+((c.r[2]+c.r[3])/2-343)*ky};
+    });
+    /* marquee: tile width and speed */
+    var tile=tier==='wide'?1306*u:tier==='stack'?Math.max(560,Math.min(1.25*W,900)):640;
+    var n=Math.ceil(W/tile)+1;
+    if(track.children.length!==n){
+      track.innerHTML=new Array(n+1).join('<div class="sh-tile"><b>BRIDAL</b><b>temple</b><b>BANGLES</b><b>everyday gold</b></div>');
+    }
+    var speed=Math.min(520,Math.max(280,.289*W))/21.33;
+    stage.style.setProperty('--tile',tile+'px'); stage.style.setProperty('--mq-dur',(tile/speed)+'s');
+    if(ready) draw(curFrame());
+  }
+
+  function crop(c,w,h,mirror){
+    var iw=c.img.naturalWidth||1, ih=c.img.naturalHeight||1;
+    var k=Math.max(w/iw,h/ih), sw=iw*k, shh=ih*k;
+    var ox=Math.min(0,Math.max(w-sw,(w-sw)*c.fx));
+    var deep=Math.min(1,Math.max(0,((shh-h)/h-.09)/.18)), fy=c.fy+(c.fw-c.fy)*deep;
+    var oy=Math.min(0,Math.max(h-shh,(h-shh)*fy));
+    c.img.style.transform=mirror?'translate('+(ox+sw)+'px,'+oy+'px) scale('+(-k)+','+k+')':'translate('+ox+'px,'+oy+'px) scale('+k+')';
+  }
+
+  function draw(frame){
+    var sw=292*kx, shh=446*ky, late=frame>=41;
+    cards.forEach(function(c,i){
+      var mf=frame-c.md, g=mf<MASK.f0?0:at(MASK,mf), el=c.el, e=ends[i];
+      if(g<=0){el.style.visibility='hidden';return;}
+      var p=c.k==='C'?1:(frame-c.sd<SPREAD.f0?0:at(SPREAD,frame-c.sd));
+      var w=sw+(e.w-sw)*p, h=shh+(e.h-shh)*p, x=W/2+(e.x-W/2)*p, y=cy+(e.y-cy)*p;
+      el.style.visibility='visible';
+      el.style.zIndex=late?c.z1:c.z0;
+      el.style.width=w+'px'; el.style.height=h+'px';
+      el.style.transform='translate('+(x-w/2)+'px,'+(y-h/2)+'px)';
+      el.style.clipPath=g>=.9995?'none':'inset('+(h*(1-g)/2)+'px '+(w*(1-g)/2)+'px round 2px)';
+      crop(c,w,h,c.mirror&&!late);
+    });
+  }
+  function curFrame(){return reduce.matches?120:(((performance.now()-start)/1000)%LOOP)*FPS;}
+  function loop(){raf=0; if(!ready||reduce.matches||!visible||document.hidden) return; draw(curFrame()); raf=requestAnimationFrame(loop);}
+  function kick(){if(!ready) return; if(reduce.matches){draw(120);return;} if(!raf) raf=requestAnimationFrame(loop);}
+
+  new ResizeObserver(layout).observe(stage);
+  if(document.fonts){document.fonts.ready.then(layout); document.fonts.addEventListener&&document.fonts.addEventListener('loadingdone',layout);}
+  layout();
+  document.addEventListener('visibilitychange',kick);
+  if('IntersectionObserver' in window) new IntersectionObserver(function(en){var was=visible;visible=en[0].isIntersecting;if(visible&&!was)start=performance.now();kick();}).observe(stage);
+  (reduce.addEventListener?reduce.addEventListener('change',function(){start=performance.now();kick();}):0);
+
+  /* start once every photo is decoded, or after 6 seconds regardless */
+  var go=function(){if(ready) return; ready=true; layout(); start=performance.now(); kick();};
+  Promise.all(cards.map(function(c){return c.img.decode().catch(function(){});})).then(go);
+  setTimeout(go,6000);
+})();
+
+/* ---------- showroom: 3D glass window and tile wall ---------- */
+(function(){
+  var $=function(q){return document.querySelector(q);}, $$=function(q){return [].slice.call(document.querySelectorAll(q));};
+  var mobile=window.matchMedia('(max-width:900px)'), still=window.matchMedia('(prefers-reduced-motion: reduce)');
+  var hero=$('#showroom'), pop=$('#pop'), photo=$('.photo'), autoBtn=$('#autoBtn');
+
+  /* products come from the collection cards, so names, photos and prices live in one place */
+  var PRODUCTS=$$('#collection .card').map(function(c){
+    var im=c.querySelector('img');
+    return {cat:c.dataset.cat,name:c.querySelector('h3').textContent,price:c.querySelector('.price').textContent,
+            meta:c.querySelector('.mat').textContent,src:im.getAttribute('src'),alt:im.alt};
+  });
+  /* s = slot in % of the wall: left column smaller/further, right column larger/nearer */
+  var CATS=[
+    {n:'Bridal',k:'bridal',s:[0,37.5,46,25]},      /* starts popped: its slot sits under the card */
+    {n:'Bangles',k:'bangles',s:[0,9,46,25]},
+    {n:'Gifts',k:'gifts',s:[0,66,46,25]},
+    {n:'Necklaces',k:'necklaces',s:[52,1,48,31]},
+    {n:'Earrings',k:'earrings',s:[52,34.5,48,31]},
+    {n:'Rings',k:'rings',s:[52,68,48,31]}];
+  CATS.forEach(function(c){c.items=[];PRODUCTS.forEach(function(p,i){if(p.cat===c.k)c.items.push(i);});});
+  function catOf(pi){for(var i=0;i<CATS.length;i++)if(CATS[i].k===PRODUCTS[pi].cat)return i;return 0;}
+
+  /* autoplay order: the store's own photos first, taking turns between categories so the card
+     moves around the wall, then the sample ring, pendant and earrings */
+  function rounds(cs){var out=[],r=0,more=true;while(more){more=false;cs.forEach(function(c){if(c.items[r]!==undefined){out.push(c.items[r]);more=true;}});r++;}return out;}
+  var SAMPLE=/03ea5ed7|a5afae2c|c5a58ede/;   /* the template's sample photos go last */
+  var ORDER=rounds(CATS).filter(function(i){return !SAMPLE.test(PRODUCTS[i].src);})
+    .concat(rounds(CATS).filter(function(i){return SAMPLE.test(PRODUCTS[i].src);}));
+
+  var SHOP='<a class="s" href="#collection" data-filter="all">Shop the collection</a>';
+  var TABS=[
+    {n:'Everyday',src:'assets/bangles-classic-gold-set.webp',k:'Fine jewelry, online',h:'Gold made to be worn <em>every day</em>.',row:SHOP+'<a href="#craft">See how it\'s made</a>'},
+    {n:'Bestsellers',src:'assets/bangles-lakshmi-temple-pair.webp',k:'Most loved',h:'Temple gold,<br>made to be <em>kept</em>.',row:SHOP},
+    {n:'Gifting',src:'assets/gift-gold-leaf-set.webp',k:'For someone special',h:'Gold leaves,<br><em>lightly</em> given.',row:SHOP}];
+
+  /* window photos: made on first use and kept, so each image loads once */
+  function phFor(src,alt){
+    var p=$$('.ph').filter(function(x){return x.dataset.src===src;})[0];
+    if(!p){p=document.createElement('div');p.className='ph';p.dataset.src=src;p.innerHTML='<img src="'+src+'" alt="">';photo.insertBefore(p,$('#cap'));}
+    if(alt)p.querySelector('img').alt=alt;
+    return p;
+  }
+  function show(view){$$('.ph').forEach(function(p){p.classList.toggle('on',p===view);});}
+  function caption(kick,html,row,instant){
+    var c=$('#cap');
+    function fill(){$('#kick').textContent=kick;$('#head').innerHTML=html;$('#capRow').innerHTML=row;}
+    if(instant||still.matches){fill();return;}
+    c.classList.add('out');
+    setTimeout(function(){fill();requestAnimationFrame(function(){c.classList.remove('out');});},300);
+  }
+
+  /* editorial tabs */
+  var tab=0;
+  TABS.forEach(function(t,i){
+    var b=document.createElement('button');b.className='tab g';b.type='button';
+    b.innerHTML=t.n+'<span class="stem"></span>';b.onclick=function(){setTab(i);schedule();};
+    $('#tabs').appendChild(b);
+  });
+  function setTab(i,instant){
+    tab=i;
+    $$('.tab').forEach(function(b,k){b.classList.toggle('on',k===i);b.setAttribute('aria-pressed',k===i);});
+    $$('.tile').forEach(function(t){t.classList.remove('cur');});
+    show(phFor(TABS[i].src));
+    caption(TABS[i].k,TABS[i].h,TABS[i].row,instant);
+  }
+
+  /* category tiles: each shows its first product's photo */
+  CATS.forEach(function(c,i){
+    var t=document.createElement('button');t.className='tile g';t.type='button';t.dataset.i=i;
+    t.style.left=c.s[0]+'%';t.style.top=c.s[1]+'%';t.style.width=c.s[2]+'%';t.style.height=c.s[3]+'%';
+    t.innerHTML='<span class="pi"><img src="'+PRODUCTS[c.items[0]].src+'" alt=""></span><span class="lb">'+c.n+'</span>';
+    t.setAttribute('aria-label','Show '+c.n);
+    t.onclick=function(){pickCat(i);schedule();};
+    $('#wall').appendChild(t);
+  });
+
+  /* popped card: shows one product; glides out of its category tile when the category changes */
+  var curCat=0, curProd=CATS[0].items[0];
+  function fillPop(pi){var p=PRODUCTS[pi];pop.classList.remove('shine');void pop.offsetWidth;pop.classList.add('shine');pop.querySelector('.pi').innerHTML='<img src="'+p.src+'" alt="">';pop.querySelector('.lb').textContent=p.name;pop.querySelector('.ct').textContent=p.price;pop.setAttribute('aria-label',p.name+', '+p.price);}
+  function lift(ci){$$('.tile').forEach(function(t){t.classList.toggle('lifted',+t.dataset.i===ci);});}
+  function showProduct(pi){
+    var p=PRODUCTS[pi], ci=catOf(pi), c=CATS[ci];
+    if(!mobile.matches&&pop.animate&&!still.matches){
+      if(ci!==curCat){
+        var from=$$('.tile')[ci].getBoundingClientRect(), to=pop.getBoundingClientRect();
+        lift(ci);fillPop(pi);
+        pop.animate([{transform:'translate('+(from.left-to.left)+'px,'+(from.top-to.top)+'px) scale('+(from.width/to.width)+','+(from.height/to.height)+')',opacity:.6},{transform:'none',opacity:1}],{duration:650,easing:'cubic-bezier(.2,.85,.25,1.05)'});
+      } else {
+        fillPop(pi);
+        if(pi!==curProd)pop.animate([{transform:'scale(.94)',opacity:.5},{transform:'none',opacity:1}],{duration:420,easing:'cubic-bezier(.2,.85,.25,1.05)'});
+      }
+    } else {lift(ci);fillPop(pi);}
+    curCat=ci;curProd=pi;
+    show(phFor(p.src,p.alt));
+    $$('.tab').forEach(function(b){b.classList.remove('on');b.setAttribute('aria-pressed','false');});
+    $$('.tile').forEach(function(t){t.classList.toggle('cur',+t.dataset.i===ci);});
+    caption(c.n+' · '+p.meta,p.name+'<span class="hp">'+p.price+'</span>',
+      '<button type="button" class="s" data-add data-name="'+p.name+'">Add to bag</button><a href="#collection" data-filter="'+c.k+'">Shop '+c.n.toLowerCase()+'</a>');
+    step=ORDER.indexOf(pi);
+  }
+  /* a tile shows its category's next product (so Bridal cycles through all three sets) */
+  function pickCat(ci){
+    var items=CATS[ci].items, k=items.indexOf(curProd);
+    showProduct(ci===curCat&&k>-1&&!$('.tab.on')?items[(k+1)%items.length]:items[0]);
+  }
+  pop.onclick=function(){showProduct(curProd);schedule();};
+
+  /* autoplay: next product every few seconds; pauses on hover, keyboard focus, off screen,
+     hidden browser tab and the pause button; off by default for reduced-motion visitors */
+  var DELAY=4500, step=-1, timer=null, userPaused=still.matches, hover=false, focusIn=false, visible=true;
+  function canPlay(){return !userPaused&&!hover&&!focusIn&&visible&&!document.hidden;}
+  var apBar=autoBtn.querySelector('.ap-bar');
+  function bar(run){apBar.style.animation='none';void apBar.offsetWidth;apBar.style.animation=run?'apFill '+DELAY+'ms linear forwards':'';}
+  function schedule(){clearTimeout(timer);var go=canPlay();bar(go&&!still.matches);if(go)timer=setTimeout(function(){showProduct(ORDER[(step+1)%ORDER.length]);schedule();},DELAY);}
+  function setPaused(v){userPaused=v;autoBtn.setAttribute('aria-pressed',v);autoBtn.querySelector('span').textContent=v?'Play':'Pause';autoBtn.setAttribute('aria-label',v?'Play product slideshow':'Pause product slideshow');schedule();}
+  autoBtn.onclick=function(){setPaused(!userPaused);};
+  ['.win','#wall','#pop'].forEach(function(q){var el=$(q);
+    el.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'){hover=true;schedule();}});
+    el.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse'){hover=false;schedule();}});});
+  hero.addEventListener('focusin',function(e){if(e.target!==autoBtn){focusIn=true;schedule();}});
+  hero.addEventListener('focusout',function(e){if(!hero.contains(e.relatedTarget)){focusIn=false;schedule();}});
+  document.addEventListener('visibilitychange',schedule);
+
+  /* light cursor parallax: one eased transform, only while the hero is on screen */
+  var plane=$('#plane').style,room=$('#room').style,ps=pop.style;
+  var tx=0,ty=0,cx=0,cy=0,running=false;
+  hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();tx=(e.clientX-r.left)/r.width-.5;ty=(e.clientY-r.top)/r.height-.5;});
+  hero.addEventListener('pointerleave',function(){tx=0;ty=0;});
+  function loop(){
+    var ex=tx-cx,ey=ty-cy;
+    if(Math.abs(ex)>1e-4||Math.abs(ey)>1e-4){
+      cx+=ex*.06;cy+=ey*.06;
+      plane.setProperty('--py',(cx*5).toFixed(3)+'deg');plane.setProperty('--px',(-cy*3).toFixed(3)+'deg');
+      room.transform='translate3d('+(-cx*18).toFixed(1)+'px,'+(-cy*10).toFixed(1)+'px,0)';
+      ps.setProperty('--ox',(cx*14).toFixed(1)+'px');ps.setProperty('--oy',(cy*8).toFixed(1)+'px');
+    }
+    if(visible)requestAnimationFrame(loop);else running=false;
+  }
+  function start(){if(!running&&visible&&!still.matches&&!mobile.matches){running=true;requestAnimationFrame(loop);}}
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(en){visible=en[0].isIntersecting;start();schedule();}).observe(hero);
+  }
+  start();
+
+  setTab(0,true);fillPop(curProd);lift(curCat);step=ORDER.indexOf(curProd);
+  /* entrance order and gold dust; the intro class comes off once the entrance has played */
+  $$('.tile').forEach(function(t,i){t.style.setProperty('--i',i);});
+  $$('.tab').forEach(function(t,i){t.style.setProperty('--i',i);});
+  [].forEach.call($('#cap').children,function(c,i){c.style.setProperty('--i',i);});
+  setTimeout(function(){hero.classList.remove('intro');},2400);
+  if(!still.matches){var room=$('#room');for(var d=0;d<18;d++){var e=document.createElement('span');e.className='dust';
+    e.style.cssText='left:'+(Math.random()*100).toFixed(1)+'%;--s:'+(1.5+Math.random()*2.5).toFixed(1)+'px;--t:'+(10+Math.random()*10).toFixed(1)+'s;--d:-'+(Math.random()*20).toFixed(1)+'s;--x:'+(Math.random()*80-40).toFixed(0)+'px;--o:'+(.35+Math.random()*.5).toFixed(2);
+    room.appendChild(e);}}
+  setPaused(userPaused);
+})();
+</script>
+</body>
+</html>
