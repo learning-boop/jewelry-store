@@ -1,0 +1,5 @@
+# Netlify: how long browsers may keep the pictures
+/assets/film/*
+  Cache-Control: public, max-age=2592000
+/assets/*
+  Cache-Control: public, max-age=86400

@@ -1352,7 +1352,7 @@ footer a:hover{color:var(--gold-l)}
     label.insertAdjacentHTML('beforeend',' <small>(per gram, before GST)</small>');
     list.innerHTML=rows.map(function(x,i){return '<li style="--i:'+i+'"><b>'+x[0]+'</b><span>₹'+x[1].toLocaleString('en-IN')+'</span></li>';}).join('');
   };
-  var s=document.createElement('script'); s.src='gold-rate.js?t='+Math.floor(Date.now()/6e5); document.head.appendChild(s);   /* a new address every 10 minutes, so nobody sees a saved old copy */
+  var s=document.createElement('script'); s.fetchPriority='high'; s.src='gold-rate.js?t='+Math.floor(Date.now()/6e5); document.head.appendChild(s);   /* a new address every 10 minutes, so nobody sees a saved old copy */
 })();
 
 /* ---------- words: headings rise, the quote lights up with the scroll ---------- */
@@ -1576,19 +1576,25 @@ addEventListener('message',function(e){
   var blobs=new Array(N), ready=new Map(), opening=new Set();
 
   (function load(){
-    var order=[], seen={}, at=0;
+    var order=[], seen={}, at=0, COARSE=Math.ceil(N/8), away=false, held=0, loaded=document.readyState==='complete';
     [24,8,4,2,1].forEach(function(step){for(var i=0;i<N;i+=step) if(!seen[i]){seen[i]=1;order.push(i);}});
     var local=location.protocol==='file:';   /* opened straight from disk: fetch is not allowed there */
     function get(i){
       var url=DIR+('00'+i).slice(-3)+'.webp';
       if(local) return new Promise(function(ok,no){var im=new Image();im.onload=function(){ok(im);};im.onerror=no;im.src=url;});
-      return fetch(url).then(function(r){if(!r.ok) throw r.status; return r.blob();});
+      return fetch(url,{priority:'low'}).then(function(r){if(!r.ok) throw r.status; return r.blob();});
     }
     function next(){
       if(at>=order.length) return;
+      if(away&&at>=COARSE||!loaded&&at>=23){held++;return;}   /* first the page itself, then the film; and no film while the visitor is past it */
       var i=order[at++];
       get(i).then(function(b){blobs[i]=b;},function(){}).then(next);   /* a failed picture is skipped: its neighbour shows */
     }
+    function resume(){var n=held; held=0; while(n--) next();}
+    if('IntersectionObserver' in window) new IntersectionObserver(function(e){
+      away=!e[e.length-1].isIntersecting; if(!away) resume();
+    },{rootMargin:'300px 0px'}).observe(hero);
+    if(!loaded) addEventListener('load',function(){loaded=true;resume();});
     for(var k=0;k<6;k++) next();
   })();
 

@@ -17,3 +17,5 @@ Clicking a piece in the shop opens a quick view. To show weight and purity there
 **WhatsApp:** the number is in `index.html`, in the line that starts `var WHATSAPP=`. Write the country code first, digits only.
 
 Instagram reels: the three players above the footer are in `index.html` under "your reels". To change one, replace the code after `/reel/` in both places. The post must be public. The customer reviews are in the section with `id="voice"`; use only real reviews. The photos beside them are in `assets/worn/` (AI-made models wearing the shop's pieces, not the customers).
+
+On Netlify, `_headers` lets browsers keep pictures (the film for 30 days, others for 1 day), so a replaced picture with the same name can take that long to show for returning visitors.
