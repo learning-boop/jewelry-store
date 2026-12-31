@@ -16,6 +16,10 @@ Clicking a piece in the shop opens a quick view. To show weight and purity there
 
 **WhatsApp:** the number is in `index.html`, in the line that starts `var WHATSAPP=`. Write the country code first, digits only.
 
+Videos are in `assets/video/` (MP4 plus a still picture of the same name in WebP). The hero film is `hero-film`. The six shop videos were made on this computer from the photos: only the camera, the light and the hanging earring move. To change a shop video, replace its two files. Each card's `data-piece` in `index.html` must match the shop card's name; the price comes from the shop card. The videos play one at a time. The tall film beside them is `bride-portrait.mp4` with its still `bride-portrait.webp`; it has sound, which starts only when a visitor taps the speaker.
+
+Colours: peacock blue is `--navy` (`#004E60`) at the top of the styles in `index.html`.
+
 Instagram reels: the three players above the footer are in `index.html` under "your reels". To change one, replace the code after `/reel/` in both places. The post must be public. The customer reviews are in the section with `id="voice"`; use only real reviews. The photos beside them are in `assets/worn/` (AI-made models wearing the shop's pieces, not the customers).
 
 On Netlify, `_headers` lets browsers keep pictures (the film for 30 days, others for 1 day), so a replaced picture with the same name can take that long to show for returning visitors.

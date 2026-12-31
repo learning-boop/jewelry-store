@@ -7,10 +7,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700&display=swap">
 <title>Anjaneya Jewellery | Gold, bridal and temple jewellery since 1985</title>
-<meta name="theme-color" content="#101f36">
+<meta name="theme-color" content="#004E60">
 <meta name="description" content="Anjaneya Jewellery, since 1985: bridal sets, temple and antique gold, natural diamonds and earrings. Showrooms in Vijayawada and Hyderabad.">
 <style>
-:root{--navy:#101f36;--serif:Marcellus,Georgia,serif;--sans:Figtree,system-ui,sans-serif;--ivory:#F7F3EC;--sand:#EDE4D6;--ink:#13233b;--muted:#5C564F;--gold:#7E5E16;--gold-l:#D9B45A;--charcoal:#2A2826;--line:rgba(31,29,27,.14)}
+:root{--navy:#004E60;--serif:Marcellus,Georgia,serif;--sans:Figtree,system-ui,sans-serif;--ivory:#F3F8F7;--sand:#DCEAEA;--ink:#0A3640;--muted:#4B5D62;--gold:#7E5E16;--gold-l:#D9B45A;--charcoal:#12343C;--line:rgba(0,78,96,.17)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scrollbar-width:none}
 ::-webkit-scrollbar{width:0;height:0}
@@ -26,15 +26,15 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;letter-spacin
 .eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600}
 
 /* header */
-header{position:sticky;top:0;z-index:30;background:rgba(247,243,236,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:30;background:rgba(243,248,247,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;height:72px}
 .logo{font-family:var(--serif);font-size:1.677rem;font-weight:600;letter-spacing:.01em}
 nav.main{display:flex;gap:26px;font-size:0.865rem}
 nav.main a{position:relative;padding:4px 0;white-space:nowrap}
 nav.main a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--gold);transition:width .35s ease}
 nav.main a:hover::after{width:100%}
-.bag-btn{position:relative;display:flex;align-items:center;gap:9px;height:44px;padding:0 18px 0 15px;border-radius:999px;background:var(--ink);color:var(--ivory);font-size:0.856rem;font-weight:500;transition:background .25s}
-.bag-btn:hover{background:#3a3631}
+.bag-btn{position:relative;display:flex;align-items:center;gap:9px;height:44px;padding:0 18px 0 15px;border-radius:999px;background:var(--navy);color:var(--ivory);font-size:0.856rem;font-weight:500;transition:background .25s}
+.bag-btn:hover{background:#0B6276}
 .bag-btn svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .bag-btn b{min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--gold-l);color:var(--ink);display:inline-grid;place-items:center;font-size:.75rem;font-weight:700}
 .bag-btn b.bump{animation:bump .5s cubic-bezier(.3,1.6,.5,1)}
@@ -76,13 +76,13 @@ nav.main a:hover::after{width:100%}
 .cart-sum strong{font-family:var(--serif);font-weight:600;font-size:1.521rem}
 .cart-fine{font-size:.8rem;color:var(--muted);margin:4px 0 18px}
 .btn-dark,.btn-line{display:flex;align-items:center;justify-content:center;width:100%;height:52px;border-radius:999px;font-weight:600;font-size:0.883rem;transition:background .25s,color .25s,border-color .25s}
-.btn-dark{background:var(--ink);color:var(--ivory)}
+.btn-dark{background:var(--navy);color:var(--ivory)}
 .btn-dark:hover{background:var(--gold)}
-.btn-line{margin-top:10px;border:1px solid rgba(31,29,27,.25)}
+.btn-line{margin-top:10px;border:1px solid rgba(0,78,96,.35)}
 .btn-line:hover{border-color:var(--ink)}
 .cart-empty .btn-dark{width:auto;padding:0 28px;margin-top:6px}
 .menu-btn{display:none;width:44px;height:44px;align-items:center;justify-content:center;border-radius:50%}
-.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:22px;height:2px;background:var(--ink);position:relative;transition:transform .3s}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:22px;height:2px;background:var(--navy);position:relative;transition:transform .3s}
 .menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
 .menu-btn span::before{top:-7px}.menu-btn span::after{top:7px}
 .menu-open .menu-btn span{background:transparent}
@@ -100,7 +100,7 @@ nav.main a:hover::after{width:100%}
 .sh-label{left:calc(var(--u)*22);top:calc(var(--u)*22);height:max(30px,calc(var(--u)*41));display:flex;align-items:center;font-size:max(11px,calc(var(--u)*12.4));font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
 .sh-acts{right:calc(var(--u)*22);top:calc(var(--u)*22);display:flex;gap:calc(var(--u)*12.5)}
 .sh-btn{display:inline-flex;align-items:center;justify-content:center;height:max(34px,calc(var(--u)*41));padding:0 max(14px,calc(var(--u)*20));border-radius:999px;font-family:var(--sans);font-size:max(11px,calc(var(--u)*12.4));font-weight:600;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;background:var(--sand);color:var(--ink);transition:filter .2s}
-.sh-btn.ink{background:var(--ink);color:var(--ivory)}
+.sh-btn.ink{background:var(--navy);color:var(--ivory)}
 .sh-btn:hover{filter:brightness(.88)}
 .sh-btn:focus-visible{outline:3px solid var(--ink);outline-offset:5px}
 .sh-h{left:calc(var(--u)*48);bottom:calc(var(--u)*169);margin:0;font-family:var(--serif);font-weight:500;font-size:max(20.3px,calc(var(--u)*51.48));line-height:1.02;letter-spacing:-.012em;white-space:nowrap}
@@ -157,20 +157,20 @@ section{padding:110px 0}
 .card p.d{color:var(--muted);font-size:0.856rem;line-height:1.55;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .card .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:18px;gap:12px}
 .card .price{font-family:var(--serif);font-weight:600;font-size:1.275rem;color:var(--ink);white-space:nowrap}
-.add{flex:none;white-space:nowrap;height:40px;padding:0 18px;border-radius:999px;background:var(--ink);color:var(--ivory);font-weight:600;font-size:.85rem;transition:background .3s}
+.add{flex:none;white-space:nowrap;height:40px;padding:0 18px;border-radius:999px;background:var(--navy);color:var(--ivory);font-weight:600;font-size:.85rem;transition:background .3s}
 .add:hover{background:var(--gold)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:-20px 0 36px}
 .chip{height:40px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.9rem;transition:background .25s,color .25s,border-color .25s}
 .chip:hover{border-color:var(--ink)}
-.chip[aria-pressed="true"]{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--navy);color:var(--ivory);border-color:var(--ink)}
 .card[hidden],.cart [hidden]{display:none}
 .card .price,.ci-price,.cart-sum strong,.steps b{font-variant-numeric:lining-nums}
 .card .pic.sq img{object-position:50% 70%}
 
 /* hero: "pour chain" — scroll scrubs 530 frames of gold becoming a ring (Aurel design) */
-.au{--cream:#efe7dc;--ink:#13233b;--ink-2:#5a4c3d;--line:#13233b2b;--set:#efe7dc;--ease:cubic-bezier(.2,.7,.1,1);--gl:Marcellus,Georgia,serif;--it:Figtree,system-ui,sans-serif;
-  position:relative;height:680vh;margin-top:-73px;padding:0;background:var(--set);color:var(--ink);font:400 16px/1.55 var(--it)}
-.au ::selection{background:var(--ink);color:var(--cream)}
+.au{--cream:#efe7dc;--ink:#004E60;--ink-2:#5a4c3d;--line:#004E602b;--set:#efe7dc;--ease:cubic-bezier(.2,.7,.1,1);--gl:Marcellus,Georgia,serif;--it:Figtree,system-ui,sans-serif;
+  position:relative;height:680vh;padding:0;background:var(--set);color:var(--ink);font:400 16px/1.55 var(--it)}
+.au ::selection{background:var(--navy);color:var(--cream)}
 .au-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
 .au-cv{will-change:transform;position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1.2s}
 .au-cv.on{opacity:1}
@@ -192,7 +192,7 @@ section{padding:110px 0}
 .au-b.r.big{width:max-content}   /* a touch smaller than the brief's 5vw so the longest line clears the step list */
 .au-b.r.big .au-t{font-size:clamp(32.8px,3.432vw,67.1px)}
 .au-p{font-size:14px;color:var(--ink-2);max-width:34ch}
-.au-btn{display:inline-flex;align-items:center;gap:12px;margin-top:24px;padding:14px 18px 14px 22px;border-radius:999px;background:var(--ink);color:var(--cream);font-size:13px;font-weight:500;transition:transform .4s var(--ease)}
+.au-btn{display:inline-flex;align-items:center;gap:12px;margin-top:24px;padding:14px 18px 14px 22px;border-radius:999px;background:var(--navy);color:var(--cream);font-size:13px;font-weight:500;transition:transform .4s var(--ease)}
 .au-btn i{font-style:normal;transition:transform .4s var(--ease)}
 .au-btn:hover{transform:translateY(-2px)}
 .au-btn:hover i{transform:translateX(4px)}
@@ -217,7 +217,7 @@ section{padding:110px 0}
 .au-rail li.on{opacity:1;transform:none}
 .au-rail li span{font-variant-numeric:tabular-nums}
 .au-rail::before,.au-rail::after{content:"";position:absolute;right:0;top:0;width:1px;height:100%;background:var(--line)}
-.au-rail::after{background:var(--ink);transform:scaleY(var(--fill,0));transform-origin:0 0}
+.au-rail::after{background:var(--navy);transform:scaleY(var(--fill,0));transform-origin:0 0}
 .au-cue{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);display:grid;justify-items:center;gap:10px;font-size:11px;font-weight:500;line-height:1;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);pointer-events:none}
 .au-cue i{width:1px;height:44px;background:linear-gradient(var(--ink),transparent);transform-origin:50% 0;animation:auDrip 2.2s var(--ease) infinite}
 @keyframes auDrip{0%{transform:scaleY(0);opacity:1}50%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
@@ -237,9 +237,9 @@ section{padding:110px 0}
 .letter h2{font-size:clamp(1.56rem,2.652vw,2.34rem);margin:10px 0 12px}
 .letter p{color:var(--muted)}
 form.sub{display:flex;gap:10px;flex-wrap:wrap}
-form.sub input{flex:1;min-width:220px;height:54px;border-radius:999px;border:1px solid rgba(31,29,27,.25);background:#fff;padding:0 22px;font-size:1rem}
+form.sub input{flex:1;min-width:220px;height:54px;border-radius:999px;border:1px solid rgba(0,78,96,.35);background:#fff;padding:0 22px;font-size:1rem}
 form.sub input:focus{outline:2px solid var(--gold);outline-offset:2px}
-form.sub button{height:54px;padding:0 28px;border-radius:999px;background:var(--ink);color:var(--ivory);font-weight:600}
+form.sub button{height:54px;padding:0 28px;border-radius:999px;background:var(--navy);color:var(--ivory);font-weight:600}
 .msg{margin-top:12px;font-size:0.883rem;min-height:1.5em;color:var(--ink)}
 .msg.err{color:#8A2E1C}
 
@@ -250,7 +250,7 @@ footer ul{list-style:none;display:grid;gap:8px}
 footer a:hover{color:var(--gold)}
 .legal{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:.85rem}
 
-.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);background:var(--ink);color:var(--ivory);padding:14px 22px;border-radius:999px;font-size:0.883rem;transition:transform .5s cubic-bezier(.22,1,.36,1),visibility 0s .5s;visibility:hidden;z-index:50}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);background:var(--navy);color:var(--ivory);padding:14px 22px;border-radius:999px;font-size:0.883rem;transition:transform .5s cubic-bezier(.22,1,.36,1),visibility 0s .5s;visibility:hidden;z-index:50}
 .toast.show{transform:translate(-50%,0);visibility:visible;transition-delay:0s}
 
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
@@ -326,11 +326,11 @@ nav.main a::after{background:var(--gold-l)}
 .ts-p{position:absolute;left:calc((var(--x) - var(--r)) * var(--u));top:calc((var(--y) - var(--r)) * var(--u));width:calc(var(--r) * 2 * var(--u))}
 .ts-p:nth-child(2){transition-delay:.1s}.ts-p:nth-child(3){transition-delay:.2s}.ts-p:nth-child(4){transition-delay:.3s}.ts-p:nth-child(5){transition-delay:.4s}
 .ts-p a{display:block;text-align:center}
-.ts-c{display:block;aspect-ratio:1;padding:2.6%;border-radius:50%;background:conic-gradient(from 210deg,#8a6014,#f3d98c 18%,#c8952f 34%,#fff0c0 50%,#b98526 66%,#f3d98c 82%,#8a6014);box-shadow:0 14px 34px -10px rgba(16,31,54,.5)}
+.ts-c{display:block;aspect-ratio:1;padding:2.6%;border-radius:50%;background:conic-gradient(from 210deg,#8a6014,#f3d98c 18%,#c8952f 34%,#fff0c0 50%,#b98526 66%,#f3d98c 82%,#8a6014);box-shadow:0 14px 34px -10px rgba(0,78,96,.5)}
 .ts-c>span{display:block;height:100%;border-radius:50%;overflow:hidden;background:var(--sand);box-shadow:0 0 0 1px rgba(90,60,10,.45)}
 .ts-c img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.1,1)}
 .ts-p a:hover img,.ts-p a.on img{transform:scale(1.07)}
-.ts-n{position:relative;display:grid;justify-items:center;align-content:center;width:calc(226 * var(--u));aspect-ratio:200/76;margin:calc(-32 * var(--u)) 0 0 50%;transform:translateX(-50%);color:var(--navy);filter:drop-shadow(0 6px 8px rgba(16,31,54,.22))}
+.ts-n{position:relative;display:grid;justify-items:center;align-content:center;width:calc(226 * var(--u));aspect-ratio:200/76;margin:calc(-32 * var(--u)) 0 0 50%;transform:translateX(-50%);color:var(--navy);filter:drop-shadow(0 6px 8px rgba(0,78,96,.22))}
 .ts-n>svg{position:absolute;inset:0;width:100%;height:100%;fill:#FBF6EC;stroke:#b98526;stroke-width:2.4}
 .ts-n>svg+svg{position:relative;inset:auto;width:14%;height:auto;aspect-ratio:48/36;fill:#a9781f;stroke:none;margin-bottom:1%}
 .ts-n b{position:relative;font:400 max(13.4px,calc(21 * var(--u)))/1.15 var(--serif);white-space:nowrap;transition:color .3s}
@@ -367,12 +367,97 @@ nav.main a::after{background:var(--gold-l)}
 .trust li{padding:24px 20px 0 0;color:var(--muted);font-size:0.883rem}
 .trust b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(1.17rem,1.872vw,1.716rem);line-height:1.15;color:var(--ink);margin-bottom:4px;font-variant-numeric:lining-nums}
 
+/* hero: a woman in gold, on peacock blue */
+.hv{position:relative;height:calc(100svh - 73px);min-height:460px;padding:42px 0 0;overflow:hidden;overflow:clip;background:var(--navy);color:var(--ivory)}
+.hv-m{position:absolute;right:0;top:36px;bottom:0;width:42%;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent 2px,#000 22%);mask:linear-gradient(90deg,transparent 2px,#000 22%)}
+.hv-m video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hv-t{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;height:100%;width:min(1360px,calc(100% - 48px));margin:0 auto}
+.hv h1{font-weight:400;font-size:clamp(2.7rem,5.5vw,5.6rem);line-height:1.04;letter-spacing:-.015em}
+.hv h1 span{display:block;overflow:hidden;overflow:clip;padding-bottom:.14em;margin-bottom:-.14em}
+.hv h1 i{display:inline-block;font-style:normal;animation:hvUp 1.2s cubic-bezier(.16,1,.3,1) .15s backwards}
+.hv h1 span+span i{color:var(--gold-l);animation-delay:.28s}
+@keyframes hvUp{from{transform:translateY(115%)}}
+.hv-t>p{max-width:36ch;margin-top:22px;font-size:clamp(1rem,1.25vw,1.15rem);color:#D3E3E5}
+.hv-a{display:flex;align-items:center;flex-wrap:wrap;gap:14px 28px;margin-top:32px}
+.hv-b{display:inline-flex;align-items:center;min-height:54px;padding:0 30px;border-radius:99px;background:var(--gold-l);color:#063A47;font-weight:600;transition:background .25s}
+.hv-b:hover{background:#efcf80}
+.hv-l{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-decoration-color:var(--gold-l);text-underline-offset:.4em;text-decoration-thickness:1px;font-weight:500}
+.hv-l:hover{color:var(--gold-l)}
+.vp{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;cursor:pointer}
+.vp svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.vp .pl,.vp.off .pa{display:none}.vp.off .pl{display:block}
+.hv .vp{position:absolute;z-index:3;right:24px;bottom:92px;background:rgba(0,38,48,.6);color:var(--ivory)}
+.hv .vp:hover{background:var(--navy)}
+.hv :focus-visible{outline:2px solid var(--gold-l);outline-offset:4px}
+@supports (animation-timeline:scroll()){@media (prefers-reduced-motion:no-preference){.hv-m video{animation:hvPar linear both;animation-timeline:scroll();animation-range:0 100svh}}}
+@keyframes hvPar{to{transform:translateY(9%) scale(1.06)}}
+@media (max-width:760px),(max-aspect-ratio:1/1){
+  .hv{height:calc(100svh - 73px);min-height:560px;padding:0}
+  .hv-m{width:100%;bottom:24%;-webkit-mask:linear-gradient(0deg,transparent 2px,rgba(0,0,0,.2) 14%,#000 46%);mask:linear-gradient(0deg,transparent 2px,rgba(0,0,0,.2) 14%,#000 46%)}
+  .hv-m video{object-position:50% 22%}
+  .hv-t{justify-content:flex-end;width:100%;padding:0 24px clamp(20px,4svh,44px)}
+  .hv h1{font-size:clamp(2.2rem,10.4vw,4.4rem)}
+  .hv-t>p{margin-top:12px;max-width:40ch;font-size:.98rem;line-height:1.5}.hv-a{margin-top:18px;gap:8px 18px}.hv-b{min-height:50px;padding:0 22px}
+  .hv .vp{top:72px;bottom:auto;right:16px}
+}
+@media (min-width:600px) and (min-aspect-ratio:3/4) and (max-aspect-ratio:1/1){.hv-m{bottom:20%}}
+@media (max-width:760px) and (max-height:720px) and (max-aspect-ratio:1/1){.hv{min-height:480px}.hv-m{bottom:18%}.hv-t>p{display:none}.hv h1{font-size:2.1rem}}
+@media (max-height:520px) and (min-aspect-ratio:1/1){.hv-m video{object-position:50% 16%}.hv{min-height:0;height:calc(100svh - 73px)}.hv h1{font-size:2.1rem}.hv-t>p{margin-top:10px;font-size:.92rem;line-height:1.4}.hv-a{margin-top:14px}.hv-b{min-height:46px}}
+@media (prefers-reduced-motion:reduce){.hv h1 i{animation:none}}
+
+/* shop the video */
+.wv{padding:clamp(40px,3.6vw,64px) 0 clamp(56px,5vw,84px);background:var(--sand)}
+.wv-top{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;width:min(1360px,calc(100% - 48px));margin:0 auto clamp(22px,2.6vw,38px)}
+.wv-top h2{font-size:clamp(1.7rem,3vw,2.7rem);line-height:1.1}
+.wv-top p{margin-top:8px;color:var(--muted)}
+.wv-ar{display:flex;gap:8px;flex:none}
+.wv-ar button{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--navy);border-radius:50%;color:var(--navy);background:none;cursor:pointer;transition:background .25s,color .25s,opacity .25s}
+.wv-ar button:hover:not(:disabled){background:var(--navy);color:var(--ivory)}
+.wv-ar button:disabled{opacity:.3;cursor:default}
+.wv-ar svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.wv-row{--pad:max(24px,calc(50vw - 680px));display:flex;gap:clamp(12px,1.4vw,20px);margin:0;padding:0 var(--pad);list-style:none;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scroll-padding:0 var(--pad);scrollbar-width:none}
+.wv-row::-webkit-scrollbar{display:none}
+.wv-c{flex:0 0 clamp(236px,22.4vw,325px);scroll-snap-align:start}
+.wv-v{position:relative;display:block;width:100%;aspect-ratio:3/4;padding:0;border-radius:6px;overflow:hidden;background:var(--navy);color:var(--ivory);text-align:left;cursor:pointer}
+.wv-v video{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.16,1,.3,1)}
+@media (hover:hover){.wv-v:hover video{transform:scale(1.045)}}
+.wv-n{position:absolute;left:0;right:0;bottom:0;padding:64px 16px 14px;background:linear-gradient(transparent,rgba(0,38,48,.88))}
+.wv-n b{display:block;font:400 1.12rem/1.25 var(--serif)}
+.wv-n span{display:block;margin-top:3px;font-size:.95rem;font-variant-numeric:lining-nums}
+.wv-v:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.wv .add{width:100%;margin-top:10px;border-color:var(--navy);color:var(--navy)}
+.wv .add:hover{background:var(--navy);color:var(--ivory)}
+/* the feature film on the left, the pieces beside it */
+.wv-g{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,3.4vw,56px);align-items:end;width:min(1360px,calc(100% - 48px));margin:0 auto}
+.wv-g .wv-top{width:auto}
+.wv-g .wv-row{--pad:0px}
+.wv-g .wv-c{flex-basis:clamp(210px,20.5vw,292px)}
+.wv-fv{position:relative;height:min(660px,calc(100svh - 206px));min-height:420px;aspect-ratio:9/16;border-radius:6px;overflow:hidden;background:var(--navy)}
+.wv-fv video{display:block;width:100%;height:100%;object-fit:cover}
+.wv-s{position:absolute;right:12px;top:12px;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(0,38,48,.6);color:var(--ivory);cursor:pointer}
+.wv-s:hover{background:var(--navy)}
+.wv-s svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wv-s .on,.wv-s[aria-pressed=true] .no{display:none}.wv-s[aria-pressed=true] .on{display:block}
+.wv-s:focus-visible{outline:2px solid var(--gold-l);outline-offset:3px}
+.wv-fa{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;border-radius:99px;background:var(--navy);color:var(--ivory);font-weight:600;transition:background .25s,color .25s}
+.wv-fa:hover{background:var(--gold-l);color:var(--navy)}
+.wv-fa:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+@media (max-width:860px){
+  .wv-g{grid-template-columns:minmax(0,1fr);width:100%;gap:36px}
+  .wv-g .wv-top{width:calc(100% - 48px)}
+  .wv-g .wv-row{--pad:24px}.wv-g .wv-c{flex-basis:clamp(236px,34vw,300px)}
+  .wv-f{width:min(calc(100% - 48px),420px);margin:0 auto}
+  .wv-fv{width:100%;height:auto;min-height:0}
+}
+@media (max-width:600px){.wv-g .wv-c{flex-basis:70vw}.wv-ar [data-w]{display:none}}
+
 /* the bridal look: a bride puts on the pieces as you scroll */
-.bw{--night:#071526;position:relative;padding:0;background:var(--night);color:var(--ivory)}
+.bw{--night:#022930;position:relative;padding:0;background:var(--night);color:var(--ivory)}
 .bw-pin{position:sticky;top:73px;height:calc(100svh - 73px);min-height:300px;overflow:hidden;overflow:clip}
 .bw-in{height:100%;width:min(1360px,calc(100% - 48px));margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,72px)}
+@media (min-aspect-ratio:1/1),(min-width:1001px){.bw-in{position:relative}.bw-in::after{content:"";position:absolute;z-index:1;right:-2px;top:0;bottom:0;width:5px;background:var(--night)}}   /* hides a hairline at the photo's edge */
 .bw-f{position:relative;height:100%;overflow:hidden;container-type:size}
-.bw-f::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,var(--night),rgba(7,21,38,0) 15%,rgba(7,21,38,0) 85%,var(--night))}
+.bw-f::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,var(--night),rgba(2,41,48,0) 15%,rgba(2,41,48,0) 85%,var(--night))}
 .bw-p{position:absolute;left:0;top:0;width:max(100cqw,80.69cqh);aspect-ratio:1136/1408;transform-origin:0 0;will-change:transform}
 .bw-p img{position:absolute;display:block;height:auto;max-width:none}
 .bw-p .b0{inset:0;width:100%}
@@ -382,16 +467,16 @@ nav.main a::after{background:var(--gold-l)}
 .bw-p .j3{left:74.032%;top:79.332%;width:25.968%}
 .bw-t{align-self:center;min-width:0}
 .bw-t h2{font-size:clamp(1.8rem,3.3vw,2.9rem);line-height:1.1;text-wrap:balance}
-.bw-t>p{margin-top:12px;max-width:34ch;color:#c3cad5}
+.bw-t>p{margin-top:12px;max-width:34ch;color:#C2D5D8}
 .bw-l{list-style:none;margin:clamp(18px,4svh,40px) 0 0;padding:0;border-top:1px solid rgba(217,180,90,.28)}
 .bw-l li{border-bottom:1px solid rgba(217,180,90,.28)}
 .bw-l button{display:flex;align-items:baseline;justify-content:space-between;gap:20px;width:100%;min-height:48px;padding:clamp(9px,1.9svh,18px) 0;background:none;color:inherit;text-align:left;cursor:pointer;transition:opacity .5s}
 .bw-l b{font:400 clamp(1.05rem,1.6vw,1.4rem)/1.25 var(--serif);transition:color .5s}
-.bw-l span{flex:none;color:#c3cad5;font-size:.95rem;font-variant-numeric:tabular-nums}
+.bw-l span{flex:none;color:#C2D5D8;font-size:.95rem;font-variant-numeric:tabular-nums}
 .bw-l .off button{opacity:.55}
 .bw-l .on b,.bw-l button:hover b{color:var(--gold-l)}
 .bw-b{display:flex;align-items:center;justify-content:space-between;gap:14px 28px;flex-wrap:wrap;margin-top:clamp(16px,3.4svh,32px)}
-.bw-b p{color:#c3cad5;font-size:.95rem}
+.bw-b p{color:#C2D5D8;font-size:.95rem}
 .bw-b strong{display:block;margin-top:4px;font:400 clamp(1.5rem,2.3vw,2rem)/1 var(--serif);color:var(--ivory)}
 .bw-a{white-space:nowrap;min-height:50px;padding:0 30px;border-radius:99px;background:var(--gold-l);color:var(--navy);font-weight:600;cursor:pointer;transition:background .25s}
 .bw-a:hover{background:#efcf80}
@@ -399,7 +484,7 @@ nav.main a::after{background:var(--gold-l)}
 @media (max-width:1000px) and (orientation:portrait){
   .bw-in{width:100%;grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:0}
   .bw-f{order:-1}
-  .bw-f::after{background:linear-gradient(0deg,var(--night) 3px,rgba(7,21,38,0) 22%)}
+  .bw-f::after{background:linear-gradient(0deg,var(--night) 3px,rgba(2,41,48,0) 22%)}
   .bw-t{padding:0 24px 18px;position:relative;isolation:isolate;margin-top:-18px}
   .bw-t::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:15px;height:6px;background:var(--night)} /* hides a hairline under the photo */
   .bw-t h2{font-size:1.5rem}.bw-t>p{display:none}
@@ -425,14 +510,14 @@ nav.main a::after{background:var(--gold-l)}
 .card .row{padding-top:14px}
 .card .price{font-family:var(--sans);font-weight:500;font-size:0.977rem}
 .add{background:none;color:var(--ink);border:1px solid var(--ink);font-weight:500;height:44px}
-.add:hover{background:var(--ink);color:var(--ivory)}
+.add:hover{background:var(--navy);color:var(--ivory)}
 .chip{height:44px;background:none}
 .ci-name{font-weight:400;font-size:1.004rem}
 .ci-price,.cart-sum strong{font-family:var(--sans);font-weight:500}
 .ci-price{font-size:0.93rem}.cart-sum strong{font-size:1.275rem}
 
 /* whatsapp: a round button after the film; its label slides out when pointed at */
-.wa{position:fixed;z-index:25;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));display:flex;align-items:center;height:56px;padding:0 14px;border-radius:99px;background:#12803F;color:#fff;font-weight:600;font-size:.95rem;box-shadow:0 0 0 2px var(--ivory),0 12px 26px -10px rgba(10,20,37,.6);opacity:0;visibility:hidden;transform:translateY(20px) scale(.8);transition:opacity .35s,transform .6s cubic-bezier(.16,1,.3,1),visibility 0s .4s,background .25s}
+.wa{position:fixed;z-index:25;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));display:flex;align-items:center;height:56px;padding:0 14px;border-radius:99px;background:#12803F;color:#fff;font-weight:600;font-size:.95rem;box-shadow:0 0 0 2px var(--ivory),0 12px 26px -10px rgba(0,38,48,.6);opacity:0;visibility:hidden;transform:translateY(20px) scale(.8);transition:opacity .35s,transform .6s cubic-bezier(.16,1,.3,1),visibility 0s .4s,background .25s}
 .wa.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
 .wa:hover{background:#0E6B34}
 .wa svg{width:28px;height:28px;fill:currentColor;flex:none}
@@ -445,7 +530,7 @@ nav.main a::after{background:var(--gold-l)}
 .qv-l .qv-w{display:flex;align-items:center;gap:8px}
 .qv-l svg{width:18px;height:18px;fill:#12803F;flex:none}
 
-/* gold rate: sits under the bar, over the top of the film, and scrolls away with the page */
+/* gold rate: sits under the bar, over the top of the hero, and scrolls away with the page */
 .gr{position:absolute;z-index:6;left:0;right:0;top:73px;display:flex;align-items:center;justify-content:center;gap:4px clamp(18px,3vw,44px);min-height:42px;padding:6px 20px;background:#E9D29A;color:var(--navy);font-size:.9rem;line-height:1.3}
 .gr p,.gr ul{margin:0;padding:0}
 .gr ul{display:flex;gap:clamp(18px,3vw,44px);list-style:none}
@@ -476,7 +561,7 @@ nav.main a::after{background:var(--gold-l)}
 @media (hover:none){.qv-t{left:auto;right:10px;bottom:10px;width:40px;padding:0;justify-content:center;opacity:1;transform:none!important}.qv-t span{display:none}}
 .qv{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:24px;border:0;background:none;color:var(--ink);overflow:hidden;overscroll-behavior:contain}
 .qv[open]{display:grid;place-items:center}
-.qv::backdrop{background:rgba(10,20,37,.72)}
+.qv::backdrop{background:rgba(0,38,48,.72)}
 .qv-p{--h:min(700px,100svh - 48px);position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);width:min(1080px,100%);height:var(--h)}
 .qv-bg{position:absolute;inset:0;background:var(--ivory);border-radius:6px}
 .qv-s{position:relative;z-index:1;height:var(--h);width:min(calc(var(--h) * .82),52vw);overflow:hidden;border-radius:6px 0 0 6px;background:var(--sand);transform-origin:0 0}
@@ -495,7 +580,7 @@ nav.main a::after{background:var(--gold-l)}
 .qv-n{display:flex;align-items:center;gap:8px;margin-bottom:auto;color:var(--muted);font-size:.88rem}
 .qv-n span{margin:0 4px;font-variant-numeric:tabular-nums}
 .qv-n button{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;cursor:pointer;transition:background .25s,color .25s}
-.qv-n button:hover{background:var(--ink);color:var(--ivory)}
+.qv-n button:hover{background:var(--navy);color:var(--ivory)}
 .qv-n .qv-x{margin-left:auto}
 .qv h2{margin-top:28px;font-size:clamp(1.7rem,2.7vw,2.5rem);line-height:1.1;text-wrap:balance}
 .qv h2:focus{outline:0}
@@ -526,7 +611,7 @@ nav.main a::after{background:var(--gold-l)}
   .qv-a{position:sticky;bottom:0;grid-template-columns:1fr auto;gap:18px;align-items:center;margin:10px 0 0;padding:10px 0 14px;background:var(--ivory)}
 }
 
-.btn-gold{display:inline-flex;align-items:center;gap:12px;height:52px;padding:0 26px;margin-top:20px;border-radius:999px;background:var(--gold-l);color:#14253c;font-weight:600;transition:background .3s}
+.btn-gold{display:inline-flex;align-items:center;gap:12px;height:52px;padding:0 26px;margin-top:20px;border-radius:999px;background:var(--gold-l);color:#063A47;font-weight:600;transition:background .3s}
 .btn-gold:hover{background:#ecd08a}
 /* page progress: a fine gold line under the bar */
 @supports (animation-timeline:scroll()){
@@ -543,7 +628,7 @@ nav.main a::after{background:var(--gold-l)}
 .card:hover .pic .whole.ok{opacity:1}
 .all-b{display:flex;justify-content:center;margin-top:clamp(36px,4vw,56px)}
 .all-b button{min-height:50px;padding:0 30px;border:1px solid var(--ink);border-radius:99px;color:var(--ink);background:none;font-weight:600;cursor:pointer;transition:background .3s,color .3s}
-.all-b button:hover{background:var(--ink);color:var(--ivory)}
+.all-b button:hover{background:var(--navy);color:var(--ivory)}
 .all-b[hidden]{display:none}
 
 /* customers' words: held on screen while the row of reviews moves sideways with the scroll */
@@ -554,7 +639,7 @@ nav.main a::after{background:var(--gold-l)}
 .vo-n{display:flex;align-items:center;gap:8px;flex:none}
 .vo-n span{min-width:3.6em;margin-right:6px;text-align:right;color:var(--muted);font-size:.92rem;font-variant-numeric:tabular-nums}
 .vo-n button{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--ink);border-radius:50%;color:var(--ink);background:none;cursor:pointer;transition:background .25s,color .25s,opacity .25s}
-.vo-n button:hover:not(:disabled){background:var(--ink);color:var(--ivory)}
+.vo-n button:hover:not(:disabled){background:var(--navy);color:var(--ivory)}
 .vo-n button:disabled{opacity:.3;cursor:default}
 .vo-n svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .vo-row{--w:min(1120px,80vw);--g:clamp(40px,7vw,120px);flex:1;display:flex;align-items:center;gap:var(--g);width:max-content;margin:0;padding:0 calc((100vw - var(--w)) / 2);list-style:none}
@@ -588,7 +673,7 @@ nav.main a::after{background:var(--gold-l)}
 /* showrooms */
 .rooms{background:var(--navy);color:var(--ivory);padding:clamp(80px,10vw,150px) 0}
 .rooms{position:relative;overflow:hidden;overflow:clip}
-.rooms::before{content:"";position:absolute;inset:0;background:url(assets/story/temple.webp) 50% 0/cover;mix-blend-mode:luminosity;opacity:.2;-webkit-mask:linear-gradient(#000,transparent 62%);mask:linear-gradient(#000,transparent 62%)}
+.rooms::before{content:"";position:absolute;inset:0;background:url(assets/story/temple.webp?v=2) 50% 0/cover;mix-blend-mode:luminosity;opacity:.2;-webkit-mask:linear-gradient(#000,transparent 62%);mask:linear-gradient(#000,transparent 62%)}
 .rooms .wide{position:relative}
 .rooms-g{position:relative}
 .rooms-g::before,.rooms-g::after{content:"";position:absolute;background:var(--gold-l);transition:transform 1.6s cubic-bezier(.3,0,.1,1) .2s}
@@ -596,11 +681,11 @@ nav.main a::after{background:var(--gold-l)}
 .rooms-g::after{left:50%;top:-5px;width:9px;height:9px;margin-left:-4.5px;transform:rotate(45deg)}
 .rooms-g.reveal:not(.in)::before{transform:scaleX(0)}.rooms-g.reveal:not(.in)::after{transform:rotate(45deg) scale(0)}
 .rooms h2{font-size:clamp(1.872rem,3.9vw,3.588rem);line-height:1;margin-top:14px}
-.rooms-g{display:grid;grid-template-columns:1fr 1fr;margin-top:clamp(40px,6vw,84px);border-top:1px solid rgba(247,243,236,.18)}
+.rooms-g{display:grid;grid-template-columns:1fr 1fr;margin-top:clamp(40px,6vw,84px);border-top:1px solid rgba(243,248,247,.18)}
 .rooms-g>div{padding:36px clamp(20px,4vw,64px) 0 0}
-.rooms-g>div+div{padding-left:clamp(20px,4vw,64px);padding-right:0;border-left:1px solid rgba(247,243,236,.18)}
+.rooms-g>div+div{padding-left:clamp(20px,4vw,64px);padding-right:0;border-left:1px solid rgba(243,248,247,.18)}
 .rooms h3{font-size:clamp(1.56rem,3.12vw,2.808rem)}
-.rooms address{font-style:normal;color:#c9cfd9;margin:18px 0 22px;max-width:38ch}
+.rooms address{font-style:normal;color:#C8DADC;margin:18px 0 22px;max-width:38ch}
 .rooms .acts{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center}
 .rooms .btn-gold{margin:0}
 
@@ -613,7 +698,7 @@ nav.main a::after{background:var(--gold-l)}
 .ig-act{display:flex;align-items:center;gap:12px}
 .ig-follow{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--ink);border-radius:99px;color:var(--ink);background:none;transition:background .3s,color .3s}
 .ig-follow{gap:10px;padding:0 22px;font-weight:600}
-.ig-follow:hover{background:var(--ink);color:var(--ivory)}
+.ig-follow:hover{background:var(--navy);color:var(--ivory)}
 .ig svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;flex:none}
 .ig-reels{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,380px));justify-content:center;gap:clamp(14px,2vw,28px);width:min(1360px,calc(100% - 48px));margin:0 auto;padding:0}
 .ig-reels li{position:relative;overflow:hidden;border-radius:6px;background:var(--sand)}
@@ -625,16 +710,16 @@ nav.main a::after{background:var(--gold-l)}
   .ig-reels::-webkit-scrollbar{display:none}.ig-reels li{scroll-snap-align:start}
 }
 .letter{border-radius:4px}
-footer{background:var(--navy);color:#b9c1cd;padding-top:72px}
+footer{background:var(--navy);color:#B5CCD0;padding-top:72px}
 footer .wrap{width:min(1360px,calc(100% - 48px))}
 footer h4{font-family:var(--sans);font-weight:600;color:var(--ivory)}
 footer a{display:inline-block;padding:4px 0}
 footer a:hover{color:var(--gold-l)}
-.legal{border-color:rgba(247,243,236,.16)}
+.legal{border-color:rgba(243,248,247,.16)}
 .foot>div{min-width:0}
 .foot .logo img{height:auto;width:min(270px,100%)}
 
-@media (max-width:1080px){.mobile-nav{background:var(--navy);width:100%;border-color:rgba(217,180,90,.22)}.mobile-nav a{border-color:rgba(247,243,236,.14)}}
+@media (max-width:1080px){.mobile-nav{background:var(--navy);width:100%;border-color:rgba(217,180,90,.22)}.mobile-nav a{border-color:rgba(243,248,247,.14)}}
 @media (max-width:900px){
   .trust{grid-template-columns:1fr 1fr 1fr}
   .trust li{padding-right:12px;font-size:.88rem}
@@ -649,7 +734,7 @@ footer a:hover{color:var(--gold-l)}
   .rooms-g{grid-template-columns:1fr}
   .foot>div:last-child{grid-column:1/-1}
   .rooms-g>div,.rooms-g>div+div{padding:32px 0;border-left:0}
-  .rooms-g>div+div{border-top:1px solid rgba(247,243,236,.18)}
+  .rooms-g>div+div{border-top:1px solid rgba(243,248,247,.18)}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
@@ -693,44 +778,55 @@ footer a:hover{color:var(--gold-l)}
     <ul id="grList" hidden></ul>
     <p class="gr-f" id="grNote" hidden>Per gram, before making charges and GST</p>
   </aside>
-  <section class="au" id="process" aria-labelledby="page-title">
-    <h1 id="page-title" class="sr">Anjaneya Jewellery: gold, bridal and temple jewellery since 1985</h1>
-    <div class="au-pin">
-      <canvas class="au-cv" id="auCv" aria-hidden="true"></canvas>
-
-      <div class="au-beat">
-        <div class="au-b l big high"><h2 class="au-t"><span>Born</span> <span>from</span> <span>gold.</span></h2></div>
-        <div class="au-b l low"><span class="au-k">Crafting moments since 1985</span><p class="au-p">From raw gold to the ring on your hand. Scroll to watch it happen.</p></div>
-        <div class="au-b cta"><a class="au-btn" href="#collection" data-filter="all">Shop the collection <i aria-hidden="true">→</i></a></div>
-        <span class="au-n tr" aria-hidden="true">01</span>
-      </div>
-      <div class="au-beat scr">
-        <div class="au-b r"><span class="au-k">Melt</span><h2 class="au-t"><span>Fire</span> <span>wakes it.</span></h2><p class="au-p">Raw grains of gold meet the flame and melt into one bright pool.</p></div>
-        <span class="au-n" aria-hidden="true">02</span>
-      </div>
-      <div class="au-beat scl">
-        <div class="au-b l"><span class="au-k">Cast</span><h2 class="au-t"><span>One steady</span> <span>pour.</span></h2><p class="au-p">Molten gold fills the mould in a single stream and takes its first shape.</p></div>
-        <span class="au-n" aria-hidden="true">03</span>
-      </div>
-      <div class="au-beat scl">
-        <div class="au-b l big"><span class="au-k">Quench</span><h2 class="au-t"><span>Let it</span> <span>rest.</span></h2><p class="au-p">Still glowing red, the ring drops into cold water and sets.</p></div>
-        <span class="au-n" aria-hidden="true">04</span>
-      </div>
-      <div class="au-beat scr">
-        <div class="au-b r"><span class="au-k">Polish</span><h2 class="au-t"><span>Bring out</span> <span>the shine.</span></h2><p class="au-p">Patient polishing turns a matte surface into a mirror.</p></div>
-        <span class="au-n" aria-hidden="true">05</span>
-      </div>
-      <div class="au-beat">
-        <div class="au-card" data-tilt="-8" style="top:20%;left:18%"><b>Gold</b><svg viewBox="0 0 120 34" aria-hidden="true"><path d="M0 34 L22 14 L36 22 L58 4 L80 20 L94 12 L120 30 L120 34 Z"/></svg><strong>BIS Hallmark</strong><small>Hallmark showroom</small></div>
-        <div class="au-card" data-tilt="6" style="top:max(9%,80px);left:28%"><b>Diamond</b><svg viewBox="0 0 120 34" aria-hidden="true"><path d="M0 34 L22 14 L36 22 L58 4 L80 20 L94 12 L120 30 L120 34 Z"/></svg><strong>Natural only</strong><small>GIA</small></div>
-        <div class="au-card" data-tilt="-4" style="top:52%;left:14%"><b>Platinum</b><svg viewBox="0 0 120 34" aria-hidden="true"><path d="M0 34 L22 14 L36 22 L58 4 L80 20 L94 12 L120 30 L120 34 Z"/></svg><strong>Quietly bright</strong><small>Alongside our gold</small></div>
-        <div class="au-b r big"><span class="au-k">Made to be worn</span><h2 class="au-t"><span>Gold for</span> <span>every</span> <span>joy.</span></h2><p class="au-p">For weddings, for festivals and for every day in between.</p><a class="au-btn" href="#collection" data-filter="all">Find your piece <i aria-hidden="true">→</i></a></div>
-        <span class="au-n" aria-hidden="true">06</span>
-      </div>
-
-      <ol class="au-rail" id="auRail" aria-hidden="true"><li class="on"><span>01</span>Ore</li><li><span>02</span>Melt</li><li><span>03</span>Cast</li><li><span>04</span>Quench</li><li><span>05</span>Polish</li><li><span>06</span>Wear</li></ol>
-      <div class="au-cue" id="auCue" aria-hidden="true">Scroll to begin<i></i></div>
+  <section class="hv" id="welcome" aria-labelledby="page-title">
+    <div class="hv-m"><video id="hvV" muted loop playsinline autoplay poster="assets/video/hero-film.webp" src="assets/video/hero-film.mp4" width="720" height="1280" aria-label="A bride in a red silk saree wearing gold necklaces, jhumkas and bangles"></video></div>
+    <div class="hv-t">
+      <h1 id="page-title"><span><i>Wear the gold</i></span> <span><i>you love.</i></span></h1>
+      <p>Bridal sets, temple jewellery and everyday gold from Anjaneya Jewellery, in Vijayawada and Hyderabad since 1985.</p>
+      <div class="hv-a"><a class="hv-b" href="#collection" data-filter="all">Shop the collection</a><a class="hv-l" href="#watch">Watch and shop</a></div>
     </div>
+    <button type="button" class="vp" data-vp="hv" aria-label="Pause the video"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pa" d="M8 5v14M16 5v14"/><path class="pl" d="M8 5l11 7-11 7z"/></svg></button>
+  </section>
+
+  <!-- shop the video: each card is one piece from the shop. Names must match the shop card; prices come from there -->
+  <section class="wv" id="watch" aria-labelledby="watch-title">
+   <div class="wv-g">
+    <div class="wv-f">
+      <div class="wv-fv"><video id="wvFilm" muted playsinline preload="none" poster="assets/video/bride-portrait.webp" data-src="assets/video/bride-portrait.mp4" width="406" height="720" aria-label="A bride in a red silk saree wearing gold necklaces, a jhumka and bangles"></video>
+        <button type="button" class="wv-s" id="wvSound" aria-label="Turn the sound on" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="no" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button></div>
+      <a class="wv-fa" href="#collection" data-filter="bridal">Shop bridal sets</a>
+    </div>
+    <div class="wv-r">
+    <div class="wv-top"><div><h2 id="watch-title">Watch it, then wear it</h2><p>Tap a video to see the piece up close.</p></div>
+      <div class="wv-ar"><button type="button" class="vp" data-vp="wv" aria-label="Pause the videos"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pa" d="M8 5v14M16 5v14"/><path class="pl" d="M8 5l11 7-11 7z"/></svg></button><button type="button" data-w="-1" aria-label="Previous videos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-w="1" aria-label="More videos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+    <ul class="wv-row" id="wvRow">
+      <li class="wv-c" data-piece="Lakshmi Temple Necklace Set">
+        <button type="button" class="wv-v" aria-haspopup="dialog" aria-label="See the Lakshmi Temple Necklace Set"><video muted playsinline preload="none" poster="assets/video/lakshmi.webp" data-src="assets/video/lakshmi.mp4" width="720" height="960" aria-hidden="true" tabindex="-1"></video><span class="wv-n"><b>Lakshmi Temple Necklace Set</b><span></span></span></button>
+        <button type="button" class="add" data-name="Lakshmi Temple Necklace Set">Add to bag</button>
+      </li>
+      <li class="wv-c" data-piece="Gajalakshmi Pearl Temple Set">
+        <button type="button" class="wv-v" aria-haspopup="dialog" aria-label="See the Gajalakshmi Pearl Temple Set"><video muted playsinline preload="none" poster="assets/video/gajalakshmi.webp" data-src="assets/video/gajalakshmi.mp4" width="720" height="960" aria-hidden="true" tabindex="-1"></video><span class="wv-n"><b>Gajalakshmi Pearl Temple Set</b><span></span></span></button>
+        <button type="button" class="add" data-name="Gajalakshmi Pearl Temple Set">Add to bag</button>
+      </li>
+      <li class="wv-c" data-piece="Gold Blossom Necklace Set">
+        <button type="button" class="wv-v" aria-haspopup="dialog" aria-label="See the Gold Blossom Necklace Set"><video muted playsinline preload="none" poster="assets/video/blossom.webp" data-src="assets/video/blossom.mp4" width="720" height="960" aria-hidden="true" tabindex="-1"></video><span class="wv-n"><b>Gold Blossom Necklace Set</b><span></span></span></button>
+        <button type="button" class="add" data-name="Gold Blossom Necklace Set">Add to bag</button>
+      </li>
+      <li class="wv-c" data-piece="Pearl Jhumka Earrings">
+        <button type="button" class="wv-v" aria-haspopup="dialog" aria-label="See the Pearl Jhumka Earrings"><video muted playsinline preload="none" poster="assets/video/jhumka.webp" data-src="assets/video/jhumka.mp4" width="720" height="960" aria-hidden="true" tabindex="-1"></video><span class="wv-n"><b>Pearl Jhumka Earrings</b><span></span></span></button>
+        <button type="button" class="add" data-name="Pearl Jhumka Earrings">Add to bag</button>
+      </li>
+      <li class="wv-c" data-piece="Gold Leaf Necklace Set">
+        <button type="button" class="wv-v" aria-haspopup="dialog" aria-label="See the Gold Leaf Necklace Set"><video muted playsinline preload="none" poster="assets/video/leaf.webp" data-src="assets/video/leaf.mp4" width="720" height="960" aria-hidden="true" tabindex="-1"></video><span class="wv-n"><b>Gold Leaf Necklace Set</b><span></span></span></button>
+        <button type="button" class="add" data-name="Gold Leaf Necklace Set">Add to bag</button>
+      </li>
+      <li class="wv-c" data-piece="Classic Gold Bangle Set">
+        <button type="button" class="wv-v" aria-haspopup="dialog" aria-label="See the Classic Gold Bangle Set"><video muted playsinline preload="none" poster="assets/video/bangles.webp" data-src="assets/video/bangles.mp4" width="720" height="960" aria-hidden="true" tabindex="-1"></video><span class="wv-n"><b>Classic Gold Bangle Set</b><span></span></span></button>
+        <button type="button" class="add" data-name="Classic Gold Bangle Set">Add to bag</button>
+      </li>
+    </ul>
+    </div>
+   </div>
   </section>
 
   <section class="story" id="story" aria-labelledby="story-title">
@@ -739,7 +835,7 @@ footer a:hover{color:var(--gold-l)}
       <path id="plaque" d="M22 14H70Q88 14 100 3Q112 14 130 14H178Q179 24 192 28Q186 38 197 48Q186 58 192 68Q179 72 178 81H22Q21 72 8 68Q14 58 3 48Q14 38 8 28Q21 24 22 14Z"/>
     </defs></svg>
     <div class="ts" id="ts"><div class="ts-in">
-      <picture class="ts-bg"><source media="(max-width:600px)" srcset="assets/story/temple-phone.webp"><img src="assets/story/temple.webp" alt="" loading="lazy"></picture>
+      <picture class="ts-bg"><source media="(max-width:600px)" srcset="assets/story/temple-phone.webp?v=2"><img src="assets/story/temple.webp?v=2" alt="" loading="lazy"></picture>
       <i class="ts-l" style="--x:124;--y:220"></i><i class="ts-l" style="--x:209;--y:153;animation-delay:-1.7s"></i><i class="ts-l" style="--x:1536;--y:222;animation-delay:-3s"></i>
       <div class="ts-t reveal">
         <div class="ts-o"><svg viewBox="0 0 48 36" aria-hidden="true"><use href="#lotus"/></svg></div>
@@ -779,10 +875,10 @@ footer a:hover{color:var(--gold-l)}
         <div class="bw-b"><p>The full look<strong id="lookSum"></strong></p><button type="button" class="bw-a" id="lookAdd">Add look to bag</button></div>
       </div>
       <div class="bw-f"><div class="bw-p">
-        <img class="b0" src="assets/bride/bride.webp" alt="A bride in a crimson silk saree wearing gold temple jhumkas, a Lakshmi temple necklace and temple bangles" width="1136" height="1408" loading="lazy" decoding="async">
-        <img class="j j1" src="assets/bride/earrings.webp" alt="" width="501" height="222" loading="lazy" decoding="async">
-        <img class="j j2" src="assets/bride/necklace.webp" alt="" width="537" height="485" loading="lazy" decoding="async">
-        <img class="j j3" src="assets/bride/bangles.webp" alt="" width="295" height="291" loading="lazy" decoding="async">
+        <img class="b0" src="assets/bride/bride.webp?v=2" alt="A bride in a crimson silk saree wearing gold temple jhumkas, a Lakshmi temple necklace and temple bangles" width="1136" height="1408" loading="lazy" decoding="async">
+        <img class="j j1" src="assets/bride/earrings.webp?v=2" alt="" width="501" height="222" loading="lazy" decoding="async">
+        <img class="j j2" src="assets/bride/necklace.webp?v=2" alt="" width="537" height="485" loading="lazy" decoding="async">
+        <img class="j j3" src="assets/bride/bangles.webp?v=2" alt="" width="295" height="291" loading="lazy" decoding="async">
       </div></div>
     </div></div>
   </section>
@@ -953,6 +1049,46 @@ footer a:hover{color:var(--gold-l)}
         <li class="long"><figure><span class="vo-o" aria-hidden="true"><span><img src="assets/worn/bangles-classic-gold-set.webp" width="900" height="1098" alt="" loading="lazy" draggable="false"></span></span><div><blockquote>“If you are looking for jewelry in terms of budget and options, this is a great choice.”</blockquote><figcaption><b>Pavan Kumar</b>Customer</figcaption></div></figure></li>
       </ul>
       <div class="vo-l" aria-hidden="true"><i></i></div>
+    </div>
+  </section>
+
+  <section class="au" id="process" aria-labelledby="film-title">
+    <h2 id="film-title" class="sr">From raw gold to the ring on your hand</h2>
+    <div class="au-pin">
+      <canvas class="au-cv" id="auCv" aria-hidden="true"></canvas>
+
+      <div class="au-beat">
+        <div class="au-b l big high"><h2 class="au-t"><span>Born</span> <span>from</span> <span>gold.</span></h2></div>
+        <div class="au-b l low"><span class="au-k">Crafting moments since 1985</span><p class="au-p">From raw gold to the ring on your hand. Scroll to watch it happen.</p></div>
+        <div class="au-b cta"><a class="au-btn" href="#collection" data-filter="all">Shop the collection <i aria-hidden="true">→</i></a></div>
+        <span class="au-n tr" aria-hidden="true">01</span>
+      </div>
+      <div class="au-beat scr">
+        <div class="au-b r"><span class="au-k">Melt</span><h2 class="au-t"><span>Fire</span> <span>wakes it.</span></h2><p class="au-p">Raw grains of gold meet the flame and melt into one bright pool.</p></div>
+        <span class="au-n" aria-hidden="true">02</span>
+      </div>
+      <div class="au-beat scl">
+        <div class="au-b l"><span class="au-k">Cast</span><h2 class="au-t"><span>One steady</span> <span>pour.</span></h2><p class="au-p">Molten gold fills the mould in a single stream and takes its first shape.</p></div>
+        <span class="au-n" aria-hidden="true">03</span>
+      </div>
+      <div class="au-beat scl">
+        <div class="au-b l big"><span class="au-k">Quench</span><h2 class="au-t"><span>Let it</span> <span>rest.</span></h2><p class="au-p">Still glowing red, the ring drops into cold water and sets.</p></div>
+        <span class="au-n" aria-hidden="true">04</span>
+      </div>
+      <div class="au-beat scr">
+        <div class="au-b r"><span class="au-k">Polish</span><h2 class="au-t"><span>Bring out</span> <span>the shine.</span></h2><p class="au-p">Patient polishing turns a matte surface into a mirror.</p></div>
+        <span class="au-n" aria-hidden="true">05</span>
+      </div>
+      <div class="au-beat">
+        <div class="au-card" data-tilt="-8" style="top:20%;left:18%"><b>Gold</b><svg viewBox="0 0 120 34" aria-hidden="true"><path d="M0 34 L22 14 L36 22 L58 4 L80 20 L94 12 L120 30 L120 34 Z"/></svg><strong>BIS Hallmark</strong><small>Hallmark showroom</small></div>
+        <div class="au-card" data-tilt="6" style="top:max(9%,80px);left:28%"><b>Diamond</b><svg viewBox="0 0 120 34" aria-hidden="true"><path d="M0 34 L22 14 L36 22 L58 4 L80 20 L94 12 L120 30 L120 34 Z"/></svg><strong>Natural only</strong><small>GIA</small></div>
+        <div class="au-card" data-tilt="-4" style="top:52%;left:14%"><b>Platinum</b><svg viewBox="0 0 120 34" aria-hidden="true"><path d="M0 34 L22 14 L36 22 L58 4 L80 20 L94 12 L120 30 L120 34 Z"/></svg><strong>Quietly bright</strong><small>Alongside our gold</small></div>
+        <div class="au-b r big"><span class="au-k">Made to be worn</span><h2 class="au-t"><span>Gold for</span> <span>every</span> <span>joy.</span></h2><p class="au-p">For weddings, for festivals and for every day in between.</p><a class="au-btn" href="#collection" data-filter="all">Find your piece <i aria-hidden="true">→</i></a></div>
+        <span class="au-n" aria-hidden="true">06</span>
+      </div>
+
+      <ol class="au-rail" id="auRail" aria-hidden="true"><li class="on"><span>01</span>Ore</li><li><span>02</span>Melt</li><li><span>03</span>Cast</li><li><span>04</span>Quench</li><li><span>05</span>Polish</li><li><span>06</span>Wear</li></ol>
+      <div class="au-cue" id="auCue" aria-hidden="true">Scroll to begin<i></i></div>
     </div>
   </section>
 
@@ -1355,11 +1491,52 @@ footer a:hover{color:var(--gold-l)}
   var s=document.createElement('script'); s.fetchPriority='high'; s.src='gold-rate.js?t='+Math.floor(Date.now()/6e5); document.head.appendChild(s);   /* a new address every 10 minutes, so nobody sees a saved old copy */
 })();
 
+/* ---------- videos: the hero loops while it is on screen; the shop row plays one card at a time, then the next (two at once make scrolling stutter) ---------- */
+(function(){
+  var calm=matchMedia('(prefers-reduced-motion: reduce)').matches, off={hv:calm,wv:calm}, seen=new Set(), now=null;
+  var row=document.getElementById('wvRow'), heroV=document.getElementById('hvV'), shop=[].slice.call(document.querySelectorAll('#watch video'));
+  function run(v,go){
+    if(go){if(v.dataset.src){v.src=v.dataset.src;v.removeAttribute('data-src');} var p=v.play(); if(p) p.catch(function(){});} else v.pause();
+  }
+  function sync(){
+    var open=/cart-open|qv-open/.test(document.documentElement.className);   /* rest while the bag or a quick view is open */
+    run(heroV,seen.has(heroV)&&!off.hv&&!open);
+    if(!now||!seen.has(now)) now=shop.filter(function(v){return seen.has(v);})[0]||null;
+    shop.forEach(function(v){run(v,v===now&&!off.wv&&!open);});
+  }
+  shop.forEach(function(v){
+    v.addEventListener('ended',function(){var s=shop.filter(function(x){return seen.has(x);}); now=s[(s.indexOf(v)+1)%s.length]||null; if(now) now.currentTime=0; sync();});
+    v.closest('.wv-v,.wv-fv').addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'&&seen.has(v)&&now!==v){now=v;sync();}});
+  });
+  function label(k){var b=document.querySelector('[data-vp='+k+']');b.classList.toggle('off',off[k]);b.setAttribute('aria-label',(off[k]?'Play':'Pause')+(k==='hv'?' the video':' the videos'));}
+  ['hv','wv'].forEach(function(k){label(k);document.querySelector('[data-vp='+k+']').addEventListener('click',function(){off[k]=!off[k];label(k);sync();});});
+  new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['class']});
+  var film=document.getElementById('wvFilm'), snd=document.getElementById('wvSound');
+  snd.addEventListener('click',function(){
+    film.muted=!film.muted; snd.setAttribute('aria-pressed',!film.muted); snd.setAttribute('aria-label',film.muted?'Turn the sound on':'Turn the sound off');
+    if(!film.muted){now=film;seen.add(film);if(off.wv){off.wv=false;label('wv');}sync();}
+  });
+  if(calm) heroV.removeAttribute('autoplay');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)seen.add(e.target);else seen.delete(e.target);});sync();},{threshold:.5});
+    io.observe(heroV); shop.forEach(function(v){io.observe(v);});
+  } else {seen.add(heroV);shop.forEach(function(v){seen.add(v);});sync();}
+  row.querySelectorAll('.wv-c').forEach(function(c){
+    var add=[].filter.call(document.querySelectorAll('#collection .add'),function(b){return b.dataset.name===c.dataset.piece;})[0], card=add&&add.closest('.card'); if(!card) return;
+    c.querySelector('.wv-n span').textContent=card.querySelector('.price').textContent;
+    c.querySelector('.wv-v').addEventListener('click',function(){card.querySelector('.qv-b').click();});
+  });
+  var ar=[].slice.call(document.querySelectorAll('[data-w]'));
+  function ends(){ar[0].disabled=row.scrollLeft<8;ar[1].disabled=row.scrollLeft>row.scrollWidth-row.clientWidth-8;}
+  ar.forEach(function(b){b.addEventListener('click',function(){var s=row.children[1].offsetLeft-row.children[0].offsetLeft;row.scrollBy({left:b.dataset.w*s*Math.max(1,Math.floor(row.clientWidth/s)-1),behavior:calm?'auto':'smooth'});});});
+  row.addEventListener('scroll',ends,{passive:true}); addEventListener('resize',ends); ends();
+})();
+
 /* ---------- words: headings rise, the quote lights up with the scroll ---------- */
 (function(){
   if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('up');io.unobserve(e.target);}});},{threshold:.4});
-  ['look-title','col-title','rooms-title','letter-title'].forEach(function(id){
+  ['watch-title','look-title','col-title','rooms-title','letter-title'].forEach(function(id){
     var h=document.getElementById(id); if(!h) return;
     h.innerHTML=h.textContent.trim().split(/\s+/).map(function(w,i){return '<span class="hw"><span style="--i:'+i+'">'+w+'</span></span>';}).join(' '); io.observe(h);
   });
@@ -1576,7 +1753,7 @@ addEventListener('message',function(e){
   var blobs=new Array(N), ready=new Map(), opening=new Set();
 
   (function load(){
-    var order=[], seen={}, at=0, COARSE=Math.ceil(N/8), away=false, held=0, loaded=document.readyState==='complete';
+    var order=[], seen={}, at=0, COARSE=0, away=true, held=0, loaded=document.readyState==='complete';
     [24,8,4,2,1].forEach(function(step){for(var i=0;i<N;i+=step) if(!seen[i]){seen[i]=1;order.push(i);}});
     var local=location.protocol==='file:';   /* opened straight from disk: fetch is not allowed there */
     function get(i){
@@ -1586,14 +1763,14 @@ addEventListener('message',function(e){
     }
     function next(){
       if(at>=order.length) return;
-      if(away&&at>=COARSE||!loaded&&at>=23){held++;return;}   /* first the page itself, then the film; and no film while the visitor is past it */
+      if(away&&at>=COARSE||!loaded&&at>=23){held++;return;}   /* only while the film is on screen or coming up */
       var i=order[at++];
       get(i).then(function(b){blobs[i]=b;},function(){}).then(next);   /* a failed picture is skipped: its neighbour shows */
     }
     function resume(){var n=held; held=0; while(n--) next();}
     if('IntersectionObserver' in window) new IntersectionObserver(function(e){
       away=!e[e.length-1].isIntersecting; if(!away) resume();
-    },{rootMargin:'300px 0px'}).observe(hero);
+    },{rootMargin:'2600px 0px'}).observe(hero); else away=false;
     if(!loaded) addEventListener('load',function(){loaded=true;resume();});
     for(var k=0;k<6;k++) next();
   })();
@@ -1679,7 +1856,7 @@ addEventListener('message',function(e){
     if(idle>8) target=Math.round(target);
     var dt=Math.min(100,t-lastT||16.7), was=cur; lastT=t;
     cur+=(target-cur)*(1-Math.pow(.86,dt/16.7)); if(Math.abs(target-cur)<.01) cur=target;
-    if(r.bottom<=0) return;   /* off screen: nothing to paint */
+    if(r.bottom<=0||r.top>vh*2) return;   /* off screen: nothing to paint */
     var E=cur/LAST;
     size(); prepare(Math.round(cur),cur-was); draw(Math.round(cur));
     if(E!==lastE){lastE=E;stage(E);}
@@ -1704,8 +1881,8 @@ addEventListener('message',function(e){
     var id=a.getAttribute('href'), el=id==='#top'?null:document.querySelector(id);
     if(id!=='#top'&&!el) return;
     e.preventDefault();
-    if(lenis){lenis.start();lenis.resize();lenis.scrollTo(el||0,{force:true,offset:id==='#story'?-70:0});}
-    else window.scrollTo(0,el?el.getBoundingClientRect().top+scrollY-(id==='#story'?70:0):0); /* #story starts with a picture: keep it clear of the bar */
+    if(lenis){lenis.start();lenis.resize();lenis.scrollTo(el||0,{force:true,offset:id==='#story'||id==='#watch'?-70:0});}
+    else window.scrollTo(0,el?el.getBoundingClientRect().top+scrollY-(id==='#story'||id==='#watch'?70:0):0); /* #story starts with a picture: keep it clear of the bar */
     if(id!=='#top') history.replaceState(null,'',id);
   });
   (function loop(t){if(lenis) lenis.raf(t); tick(t); requestAnimationFrame(loop);})(performance.now());
