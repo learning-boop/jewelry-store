@@ -369,8 +369,8 @@ nav.main a::after{background:var(--gold-l)}
 
 /* hero: a woman in gold, on peacock blue */
 .hv{position:relative;height:calc(100svh - 73px);min-height:460px;padding:42px 0 0;overflow:hidden;overflow:clip;background:var(--navy);color:var(--ivory)}
-.hv-m{position:absolute;right:0;top:36px;bottom:0;width:42%;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent 2px,#000 22%);mask:linear-gradient(90deg,transparent 2px,#000 22%)}
-.hv-m video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hv-m{position:absolute;right:0;top:36px;bottom:0;width:42%;max-width:calc((100svh - 109px)*.82);overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent 2px,#000 22%);mask:linear-gradient(90deg,transparent 2px,#000 22%)}
+.hv-m video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
 .hv-t{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;height:100%;width:min(1360px,calc(100% - 48px));margin:0 auto}
 .hv h1{font-weight:400;font-size:clamp(2.7rem,5.5vw,5.6rem);line-height:1.04;letter-spacing:-.015em}
 .hv h1 span{display:block;overflow:hidden;overflow:clip;padding-bottom:.14em;margin-bottom:-.14em}
@@ -393,8 +393,8 @@ nav.main a::after{background:var(--gold-l)}
 @keyframes hvPar{to{transform:translateY(9%) scale(1.06)}}
 @media (max-width:760px),(max-aspect-ratio:1/1){
   .hv{height:calc(100svh - 73px);min-height:560px;padding:0}
-  .hv-m{width:100%;bottom:24%;-webkit-mask:linear-gradient(0deg,transparent 2px,rgba(0,0,0,.2) 14%,#000 46%);mask:linear-gradient(0deg,transparent 2px,rgba(0,0,0,.2) 14%,#000 46%)}
-  .hv-m video{object-position:50% 22%}
+  .hv-m{width:100%;max-width:none;bottom:24%;-webkit-mask:linear-gradient(0deg,transparent 2px,rgba(0,0,0,.2) 14%,#000 46%);mask:linear-gradient(0deg,transparent 2px,rgba(0,0,0,.2) 14%,#000 46%)}
+  .hv-m video{object-position:50% 0}
   .hv-t{justify-content:flex-end;width:100%;padding:0 24px clamp(20px,4svh,44px)}
   .hv h1{font-size:clamp(2.2rem,10.4vw,4.4rem)}
   .hv-t>p{margin-top:12px;max-width:40ch;font-size:.98rem;line-height:1.5}.hv-a{margin-top:18px;gap:8px 18px}.hv-b{min-height:50px;padding:0 22px}
@@ -402,7 +402,15 @@ nav.main a::after{background:var(--gold-l)}
 }
 @media (min-width:600px) and (min-aspect-ratio:3/4) and (max-aspect-ratio:1/1){.hv-m{bottom:20%}}
 @media (max-width:760px) and (max-height:720px) and (max-aspect-ratio:1/1){.hv{min-height:480px}.hv-m{bottom:18%}.hv-t>p{display:none}.hv h1{font-size:2.1rem}}
-@media (max-height:520px) and (min-aspect-ratio:1/1){.hv-m video{object-position:50% 16%}.hv{min-height:0;height:calc(100svh - 73px)}.hv h1{font-size:2.1rem}.hv-t>p{margin-top:10px;font-size:.92rem;line-height:1.4}.hv-a{margin-top:14px}.hv-b{min-height:46px}}
+@media (max-height:520px) and (min-aspect-ratio:1/1){.hv .vp{bottom:12px;right:12px}.hv{min-height:0;height:calc(100svh - 73px)}.hv h1{font-size:2.1rem}.hv-t>p{margin-top:10px;font-size:.92rem;line-height:1.4}.hv-a{margin-top:14px}.hv-b{min-height:46px}}
+/* small windows and tablets: film beside the words, so they never cover her face */
+@media (min-width:480px) and (max-width:760px),(min-width:480px) and (max-aspect-ratio:1/1){
+  .hv-m{width:54%;bottom:0;max-width:calc((100svh - 73px)*.82);-webkit-mask:linear-gradient(90deg,transparent 2px,#000 24%);mask:linear-gradient(90deg,transparent 2px,#000 24%)}
+  .hv-t{justify-content:center;width:52%;margin:0;padding:36px 0 0 24px}
+  .hv h1{font-size:clamp(1.9rem,6.4vw,4rem)}
+  .hv-t>p{max-width:28ch}
+  .hv .vp{top:auto;bottom:24px}
+}
 @media (prefers-reduced-motion:reduce){.hv h1 i{animation:none}}
 
 /* shop the video */
