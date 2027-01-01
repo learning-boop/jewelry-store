@@ -16,7 +16,7 @@ Clicking a piece in the shop opens a quick view. To show weight and purity there
 
 **WhatsApp:** the number is in `index.html`, in the line that starts `var WHATSAPP=`. Write the country code first, digits only.
 
-Videos are in `assets/video/` (MP4 plus a still picture of the same name in WebP). The hero film is `hero-film`. The six shop videos were made on this computer from the photos: only the camera, the light and the hanging earring move. To change a shop video, replace its two files. Each card's `data-piece` in `index.html` must match the shop card's name; the price comes from the shop card. The videos play one at a time. The tall film beside them is `bride-portrait.mp4` with its still `bride-portrait.webp`; it has sound, which starts only when a visitor taps the speaker.
+Videos are in `assets/video/` (MP4 plus a still picture of the same name in WebP). The hero film is `hero-peacock` on computers and `hero-peacock-small` on phones and tablets. The five shop videos were made on this computer from the photos: only the camera, the light and the hanging earring move. To change a shop video, replace its two files. Each card's `data-piece` in `index.html` must match the shop card's name; the price comes from the shop card. The videos play one at a time. Three cards, spread along the row, are films with their own speaker button: `bride-film`, `bride-closeup` and `bride-story`. They have sound, which starts only when a visitor taps the speaker.
 
 Colours: peacock blue is `--navy` (`#004E60`) at the top of the styles in `index.html`.
 

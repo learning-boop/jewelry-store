@@ -368,9 +368,10 @@ nav.main a::after{background:var(--gold-l)}
 .trust b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(1.17rem,1.872vw,1.716rem);line-height:1.15;color:var(--ink);margin-bottom:4px;font-variant-numeric:lining-nums}
 
 /* hero: a woman in gold, on peacock blue */
-.hv{position:relative;height:calc(100svh - 73px);min-height:460px;padding:42px 0 0;overflow:hidden;overflow:clip;background:var(--navy);color:var(--ivory)}
-.hv-m{position:absolute;right:0;top:36px;bottom:0;width:42%;max-width:calc((100svh - 109px)*.82);overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent 2px,#000 22%);mask:linear-gradient(90deg,transparent 2px,#000 22%)}
-.hv-m video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.hv{position:relative;height:calc(100svh - 73px);min-height:460px;padding:42px 0 0;overflow:hidden;overflow:clip;background:#003340;color:var(--ivory)}
+.hv-m{position:absolute;right:0;top:36px;bottom:0;width:100%;overflow:hidden}
+.hv-m::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,45,57,.7),rgba(0,45,57,.45) 30%,rgba(0,45,57,0) 46%)}
+.hv-m video{display:block;width:100%;height:100%;object-fit:cover;object-position:100% 0}
 .hv-t{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;height:100%;width:min(1360px,calc(100% - 48px));margin:0 auto}
 .hv h1{font-weight:400;font-size:clamp(2.7rem,5.5vw,5.6rem);line-height:1.04;letter-spacing:-.015em}
 .hv h1 span{display:block;overflow:hidden;overflow:clip;padding-bottom:.14em;margin-bottom:-.14em}
@@ -391,26 +392,19 @@ nav.main a::after{background:var(--gold-l)}
 .hv :focus-visible{outline:2px solid var(--gold-l);outline-offset:4px}
 @supports (animation-timeline:scroll()){@media (prefers-reduced-motion:no-preference){.hv-m video{animation:hvPar linear both;animation-timeline:scroll();animation-range:0 100svh}}}
 @keyframes hvPar{to{transform:translateY(9%) scale(1.06)}}
-@media (max-width:760px),(max-aspect-ratio:1/1){
+@media (max-aspect-ratio:6/5){
+  .hv-m::after{display:none}
   .hv{height:calc(100svh - 73px);min-height:560px;padding:0}
-  .hv-m{width:100%;max-width:none;bottom:24%;-webkit-mask:linear-gradient(0deg,transparent 2px,rgba(0,0,0,.2) 14%,#000 46%);mask:linear-gradient(0deg,transparent 2px,rgba(0,0,0,.2) 14%,#000 46%)}
+  .hv-m{width:100%;bottom:24%;-webkit-mask:linear-gradient(0deg,transparent 2px,rgba(0,0,0,.2) 14%,#000 46%);mask:linear-gradient(0deg,transparent 2px,rgba(0,0,0,.2) 14%,#000 46%)}
   .hv-m video{object-position:50% 0}
-  .hv-t{justify-content:flex-end;width:100%;padding:0 24px clamp(20px,4svh,44px)}
+  .hv-t{justify-content:flex-end;width:100%;padding:0 24px calc(28px + clamp(20px,3svh,36px))}   /* 28px: the next section's rounded top overlaps the hero */
   .hv h1{font-size:clamp(2.2rem,10.4vw,4.4rem)}
   .hv-t>p{margin-top:12px;max-width:40ch;font-size:.98rem;line-height:1.5}.hv-a{margin-top:18px;gap:8px 18px}.hv-b{min-height:50px;padding:0 22px}
   .hv .vp{top:72px;bottom:auto;right:16px}
 }
 @media (min-width:600px) and (min-aspect-ratio:3/4) and (max-aspect-ratio:1/1){.hv-m{bottom:20%}}
-@media (max-width:760px) and (max-height:720px) and (max-aspect-ratio:1/1){.hv{min-height:480px}.hv-m{bottom:18%}.hv-t>p{display:none}.hv h1{font-size:2.1rem}}
-@media (max-height:520px) and (min-aspect-ratio:1/1){.hv .vp{bottom:12px;right:12px}.hv{min-height:0;height:calc(100svh - 73px)}.hv h1{font-size:2.1rem}.hv-t>p{margin-top:10px;font-size:.92rem;line-height:1.4}.hv-a{margin-top:14px}.hv-b{min-height:46px}}
-/* small windows and tablets: film beside the words, so they never cover her face */
-@media (min-width:480px) and (max-width:760px),(min-width:480px) and (max-aspect-ratio:1/1){
-  .hv-m{width:54%;bottom:0;max-width:calc((100svh - 73px)*.82);-webkit-mask:linear-gradient(90deg,transparent 2px,#000 24%);mask:linear-gradient(90deg,transparent 2px,#000 24%)}
-  .hv-t{justify-content:center;width:52%;margin:0;padding:36px 0 0 24px}
-  .hv h1{font-size:clamp(1.9rem,6.4vw,4rem)}
-  .hv-t>p{max-width:28ch}
-  .hv .vp{top:auto;bottom:24px}
-}
+@media (max-width:760px) and (max-height:720px) and (max-aspect-ratio:6/5){.hv{min-height:480px}.hv-m{bottom:18%}.hv-t>p{display:none}.hv h1{font-size:2.1rem}}
+@media (max-height:520px) and (min-aspect-ratio:6/5){.hv .vp{bottom:40px;right:12px}.hv-t{padding-bottom:28px}.hv{min-height:0;height:calc(100svh - 73px)}.hv h1{font-size:2.1rem}.hv-t>p{margin-top:10px;font-size:.92rem;line-height:1.4}.hv-a{margin-top:14px}.hv-b{min-height:46px}}
 @media (prefers-reduced-motion:reduce){.hv h1 i{animation:none}}
 
 /* shop the video */
@@ -425,39 +419,28 @@ nav.main a::after{background:var(--gold-l)}
 .wv-ar svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .wv-row{--pad:max(24px,calc(50vw - 680px));display:flex;gap:clamp(12px,1.4vw,20px);margin:0;padding:0 var(--pad);list-style:none;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scroll-padding:0 var(--pad);scrollbar-width:none}
 .wv-row::-webkit-scrollbar{display:none}
-.wv-c{flex:0 0 clamp(236px,22.4vw,325px);scroll-snap-align:start}
+.wv-c{flex:0 0 clamp(190px,17vw,250px);scroll-snap-align:start}
 .wv-v{position:relative;display:block;width:100%;aspect-ratio:3/4;padding:0;border-radius:6px;overflow:hidden;background:var(--navy);color:var(--ivory);text-align:left;cursor:pointer}
 .wv-v video{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.16,1,.3,1)}
 @media (hover:hover){.wv-v:hover video{transform:scale(1.045)}}
-.wv-n{position:absolute;left:0;right:0;bottom:0;padding:64px 16px 14px;background:linear-gradient(transparent,rgba(0,38,48,.88))}
-.wv-n b{display:block;font:400 1.12rem/1.25 var(--serif)}
+.wv-n{position:absolute;left:0;right:0;bottom:0;padding:56px 14px 12px;background:linear-gradient(transparent,rgba(0,38,48,.88))}
+.wv-n b{display:block;font:400 1rem/1.25 var(--serif)}
 .wv-n span{display:block;margin-top:3px;font-size:.95rem;font-variant-numeric:lining-nums}
 .wv-v:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
 .wv .add{width:100%;margin-top:10px;border-color:var(--navy);color:var(--navy)}
 .wv .add:hover{background:var(--navy);color:var(--ivory)}
-/* the feature film on the left, the pieces beside it */
-.wv-g{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,3.4vw,56px);align-items:end;width:min(1360px,calc(100% - 48px));margin:0 auto}
-.wv-g .wv-top{width:auto}
-.wv-g .wv-row{--pad:0px}
-.wv-g .wv-c{flex-basis:clamp(210px,20.5vw,292px)}
-.wv-fv{position:relative;height:min(660px,calc(100svh - 206px));min-height:420px;aspect-ratio:9/16;border-radius:6px;overflow:hidden;background:var(--navy)}
-.wv-fv video{display:block;width:100%;height:100%;object-fit:cover}
-.wv-s{position:absolute;right:12px;top:12px;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(0,38,48,.6);color:var(--ivory);cursor:pointer}
+/* the three films with sound: same cards, with a speaker button */
+.wv-m video{object-position:50% 15%}
+.wv-s{position:absolute;z-index:2;right:12px;top:12px;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(0,38,48,.6);color:var(--ivory);cursor:pointer}
 .wv-s:hover{background:var(--navy)}
 .wv-s svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wv-m .wv-v{cursor:default}
 .wv-s .on,.wv-s[aria-pressed=true] .no{display:none}.wv-s[aria-pressed=true] .on{display:block}
 .wv-s:focus-visible{outline:2px solid var(--gold-l);outline-offset:3px}
-.wv-fa{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;border-radius:99px;background:var(--navy);color:var(--ivory);font-weight:600;transition:background .25s,color .25s}
+.wv-fa{display:flex;align-items:center;justify-content:center;height:44px;margin-top:10px;border-radius:99px;background:var(--navy);color:var(--ivory);font-weight:600;font-size:.85rem;transition:background .25s,color .25s}
 .wv-fa:hover{background:var(--gold-l);color:var(--navy)}
 .wv-fa:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
-@media (max-width:860px){
-  .wv-g{grid-template-columns:minmax(0,1fr);width:100%;gap:36px}
-  .wv-g .wv-top{width:calc(100% - 48px)}
-  .wv-g .wv-row{--pad:24px}.wv-g .wv-c{flex-basis:clamp(236px,34vw,300px)}
-  .wv-f{width:min(calc(100% - 48px),420px);margin:0 auto}
-  .wv-fv{width:100%;height:auto;min-height:0}
-}
-@media (max-width:600px){.wv-g .wv-c{flex-basis:70vw}.wv-ar [data-w]{display:none}}
+@media (max-width:600px){.wv-c{flex-basis:52vw}.wv-ar [data-w]{display:none}}
 
 /* the bridal look: a bride puts on the pieces as you scroll */
 .bw{--night:#022930;position:relative;padding:0;background:var(--night);color:var(--ivory)}
@@ -787,54 +770,17 @@ footer a:hover{color:var(--gold-l)}
     <p class="gr-f" id="grNote" hidden>Per gram, before making charges and GST</p>
   </aside>
   <section class="hv" id="welcome" aria-labelledby="page-title">
-    <div class="hv-m"><video id="hvV" muted loop playsinline autoplay poster="assets/video/hero-film.webp" src="assets/video/hero-film.mp4" width="720" height="1280" aria-label="A bride in a red silk saree wearing gold necklaces, jhumkas and bangles"></video></div>
+    <div class="hv-m"><video id="hvV" muted loop playsinline autoplay width="1280" height="720" aria-label="A bride in a red silk saree wearing gold necklaces, jhumkas and bangles"></video></div>
+    <script>/* the wide film on computers; the narrow one on phones and tablets (same rule as the styles) */
+    (function(){var v=document.getElementById('hvV'),q=matchMedia('(max-aspect-ratio:6/5)');
+      function set(){var n='assets/video/hero-peacock'+(q.matches?'-small':''),stopped=!!v.src&&v.paused;v.autoplay=!stopped;v.poster=n+'.webp';v.src=n+'.mp4';if(!stopped){var p=v.play();if(p)p.catch(function(){})}}
+      set();q.addEventListener('change',set)})();</script>
     <div class="hv-t">
       <h1 id="page-title"><span><i>Wear the gold</i></span> <span><i>you love.</i></span></h1>
       <p>Bridal sets, temple jewellery and everyday gold from Anjaneya Jewellery, in Vijayawada and Hyderabad since 1985.</p>
       <div class="hv-a"><a class="hv-b" href="#collection" data-filter="all">Shop the collection</a><a class="hv-l" href="#watch">Watch and shop</a></div>
     </div>
     <button type="button" class="vp" data-vp="hv" aria-label="Pause the video"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pa" d="M8 5v14M16 5v14"/><path class="pl" d="M8 5l11 7-11 7z"/></svg></button>
-  </section>
-
-  <!-- shop the video: each card is one piece from the shop. Names must match the shop card; prices come from there -->
-  <section class="wv" id="watch" aria-labelledby="watch-title">
-   <div class="wv-g">
-    <div class="wv-f">
-      <div class="wv-fv"><video id="wvFilm" muted playsinline preload="none" poster="assets/video/bride-portrait.webp" data-src="assets/video/bride-portrait.mp4" width="406" height="720" aria-label="A bride in a red silk saree wearing gold necklaces, a jhumka and bangles"></video>
-        <button type="button" class="wv-s" id="wvSound" aria-label="Turn the sound on" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="no" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button></div>
-      <a class="wv-fa" href="#collection" data-filter="bridal">Shop bridal sets</a>
-    </div>
-    <div class="wv-r">
-    <div class="wv-top"><div><h2 id="watch-title">Watch it, then wear it</h2><p>Tap a video to see the piece up close.</p></div>
-      <div class="wv-ar"><button type="button" class="vp" data-vp="wv" aria-label="Pause the videos"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pa" d="M8 5v14M16 5v14"/><path class="pl" d="M8 5l11 7-11 7z"/></svg></button><button type="button" data-w="-1" aria-label="Previous videos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-w="1" aria-label="More videos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
-    <ul class="wv-row" id="wvRow">
-      <li class="wv-c" data-piece="Lakshmi Temple Necklace Set">
-        <button type="button" class="wv-v" aria-haspopup="dialog" aria-label="See the Lakshmi Temple Necklace Set"><video muted playsinline preload="none" poster="assets/video/lakshmi.webp" data-src="assets/video/lakshmi.mp4" width="720" height="960" aria-hidden="true" tabindex="-1"></video><span class="wv-n"><b>Lakshmi Temple Necklace Set</b><span></span></span></button>
-        <button type="button" class="add" data-name="Lakshmi Temple Necklace Set">Add to bag</button>
-      </li>
-      <li class="wv-c" data-piece="Gajalakshmi Pearl Temple Set">
-        <button type="button" class="wv-v" aria-haspopup="dialog" aria-label="See the Gajalakshmi Pearl Temple Set"><video muted playsinline preload="none" poster="assets/video/gajalakshmi.webp" data-src="assets/video/gajalakshmi.mp4" width="720" height="960" aria-hidden="true" tabindex="-1"></video><span class="wv-n"><b>Gajalakshmi Pearl Temple Set</b><span></span></span></button>
-        <button type="button" class="add" data-name="Gajalakshmi Pearl Temple Set">Add to bag</button>
-      </li>
-      <li class="wv-c" data-piece="Gold Blossom Necklace Set">
-        <button type="button" class="wv-v" aria-haspopup="dialog" aria-label="See the Gold Blossom Necklace Set"><video muted playsinline preload="none" poster="assets/video/blossom.webp" data-src="assets/video/blossom.mp4" width="720" height="960" aria-hidden="true" tabindex="-1"></video><span class="wv-n"><b>Gold Blossom Necklace Set</b><span></span></span></button>
-        <button type="button" class="add" data-name="Gold Blossom Necklace Set">Add to bag</button>
-      </li>
-      <li class="wv-c" data-piece="Pearl Jhumka Earrings">
-        <button type="button" class="wv-v" aria-haspopup="dialog" aria-label="See the Pearl Jhumka Earrings"><video muted playsinline preload="none" poster="assets/video/jhumka.webp" data-src="assets/video/jhumka.mp4" width="720" height="960" aria-hidden="true" tabindex="-1"></video><span class="wv-n"><b>Pearl Jhumka Earrings</b><span></span></span></button>
-        <button type="button" class="add" data-name="Pearl Jhumka Earrings">Add to bag</button>
-      </li>
-      <li class="wv-c" data-piece="Gold Leaf Necklace Set">
-        <button type="button" class="wv-v" aria-haspopup="dialog" aria-label="See the Gold Leaf Necklace Set"><video muted playsinline preload="none" poster="assets/video/leaf.webp" data-src="assets/video/leaf.mp4" width="720" height="960" aria-hidden="true" tabindex="-1"></video><span class="wv-n"><b>Gold Leaf Necklace Set</b><span></span></span></button>
-        <button type="button" class="add" data-name="Gold Leaf Necklace Set">Add to bag</button>
-      </li>
-      <li class="wv-c" data-piece="Classic Gold Bangle Set">
-        <button type="button" class="wv-v" aria-haspopup="dialog" aria-label="See the Classic Gold Bangle Set"><video muted playsinline preload="none" poster="assets/video/bangles.webp" data-src="assets/video/bangles.mp4" width="720" height="960" aria-hidden="true" tabindex="-1"></video><span class="wv-n"><b>Classic Gold Bangle Set</b><span></span></span></button>
-        <button type="button" class="add" data-name="Classic Gold Bangle Set">Add to bag</button>
-      </li>
-    </ul>
-    </div>
-   </div>
   </section>
 
   <section class="story" id="story" aria-labelledby="story-title">
@@ -1044,6 +990,49 @@ footer a:hover{color:var(--gold-l)}
       </div>
       <div class="all-b" id="allB" hidden><button type="button" data-filter="all" data-every></button></div>
     </div>
+  </section>
+
+  <!-- shop the video: each card is one piece from the shop. Names must match the shop card; prices come from there -->
+  <section class="wv" id="watch" aria-labelledby="watch-title">
+    <div class="wv-top"><div><h2 id="watch-title">Watch it, then wear it</h2><p>Tap a piece to see it up close.</p></div>
+      <div class="wv-ar"><button type="button" class="vp" data-vp="wv" aria-label="Pause the videos"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pa" d="M8 5v14M16 5v14"/><path class="pl" d="M8 5l11 7-11 7z"/></svg></button><button type="button" data-w="-1" aria-label="Previous videos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-w="1" aria-label="More videos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+    <ul class="wv-row" id="wvRow">
+      <li class="wv-c wv-m">
+        <div class="wv-v"><video muted playsinline preload="none" poster="assets/video/bride-film.webp" data-src="assets/video/bride-film.mp4" width="720" height="1280" aria-label="A bride in a red silk saree wearing temple gold: necklaces, jhumkas and bangles"></video><span class="wv-n"><b>The bridal look</b></span>
+          <button type="button" class="wv-s" aria-label="Turn the sound on: The bridal look" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="no" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button></div>
+        <a class="wv-fa" href="#collection" data-filter="bridal">Shop bridal sets</a>
+      </li>
+      <li class="wv-c" data-piece="Gajalakshmi Pearl Temple Set">
+        <button type="button" class="wv-v" aria-haspopup="dialog" aria-label="See the Gajalakshmi Pearl Temple Set"><video muted playsinline preload="none" poster="assets/video/gajalakshmi.webp" data-src="assets/video/gajalakshmi.mp4" width="720" height="960" aria-hidden="true" tabindex="-1"></video><span class="wv-n"><b>Gajalakshmi Pearl Temple Set</b><span></span></span></button>
+        <button type="button" class="add" data-name="Gajalakshmi Pearl Temple Set">Add to bag</button>
+      </li>
+      <li class="wv-c" data-piece="Pearl Jhumka Earrings">
+        <button type="button" class="wv-v" aria-haspopup="dialog" aria-label="See the Pearl Jhumka Earrings"><video muted playsinline preload="none" poster="assets/video/jhumka.webp" data-src="assets/video/jhumka.mp4" width="720" height="960" aria-hidden="true" tabindex="-1"></video><span class="wv-n"><b>Pearl Jhumka Earrings</b><span></span></span></button>
+        <button type="button" class="add" data-name="Pearl Jhumka Earrings">Add to bag</button>
+      </li>
+      <li class="wv-c wv-m">
+        <div class="wv-v"><video muted playsinline preload="none" poster="assets/video/bride-closeup.webp" data-src="assets/video/bride-closeup.mp4" width="540" height="720" aria-label="A bride in a red silk saree rests her chin on her hand and smiles; she wears gold necklaces, jhumkas and bangles"></video><span class="wv-n"><b>The bride, up close</b></span>
+          <button type="button" class="wv-s" aria-label="Turn the sound on: The bride, up close" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="no" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button></div>
+        <a class="wv-fa" href="#collection" data-filter="bridal">Shop bridal sets</a>
+      </li>
+      <li class="wv-c" data-piece="Gold Blossom Necklace Set">
+        <button type="button" class="wv-v" aria-haspopup="dialog" aria-label="See the Gold Blossom Necklace Set"><video muted playsinline preload="none" poster="assets/video/blossom.webp" data-src="assets/video/blossom.mp4" width="720" height="960" aria-hidden="true" tabindex="-1"></video><span class="wv-n"><b>Gold Blossom Necklace Set</b><span></span></span></button>
+        <button type="button" class="add" data-name="Gold Blossom Necklace Set">Add to bag</button>
+      </li>
+      <li class="wv-c" data-piece="Classic Gold Bangle Set">
+        <button type="button" class="wv-v" aria-haspopup="dialog" aria-label="See the Classic Gold Bangle Set"><video muted playsinline preload="none" poster="assets/video/bangles.webp" data-src="assets/video/bangles.mp4" width="720" height="960" aria-hidden="true" tabindex="-1"></video><span class="wv-n"><b>Classic Gold Bangle Set</b><span></span></span></button>
+        <button type="button" class="add" data-name="Classic Gold Bangle Set">Add to bag</button>
+      </li>
+      <li class="wv-c wv-m">
+        <div class="wv-v"><video muted playsinline preload="none" poster="assets/video/bride-story.webp" data-src="assets/video/bride-story.mp4" width="720" height="1280" aria-label="A bride in a red silk saree shows her jhumka, her bangles and the full temple gold look"></video><span class="wv-n"><b>Temple gold</b></span>
+          <button type="button" class="wv-s" aria-label="Turn the sound on: Temple gold" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="no" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button></div>
+        <a class="wv-fa" href="#collection" data-filter="temple">Shop temple gold</a>
+      </li>
+      <li class="wv-c" data-piece="Gold Leaf Necklace Set">
+        <button type="button" class="wv-v" aria-haspopup="dialog" aria-label="See the Gold Leaf Necklace Set"><video muted playsinline preload="none" poster="assets/video/leaf.webp" data-src="assets/video/leaf.mp4" width="720" height="960" aria-hidden="true" tabindex="-1"></video><span class="wv-n"><b>Gold Leaf Necklace Set</b><span></span></span></button>
+        <button type="button" class="add" data-name="Gold Leaf Necklace Set">Add to bag</button>
+      </li>
+    </ul>
   </section>
 
   <section class="vo" id="voice" aria-labelledby="voice-title">
@@ -1513,23 +1502,28 @@ footer a:hover{color:var(--gold-l)}
     shop.forEach(function(v){run(v,v===now&&!off.wv&&!open);});
   }
   shop.forEach(function(v){
-    v.addEventListener('ended',function(){var s=shop.filter(function(x){return seen.has(x);}); now=s[(s.indexOf(v)+1)%s.length]||null; if(now) now.currentTime=0; sync();});
-    v.closest('.wv-v,.wv-fv').addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'&&seen.has(v)&&now!==v){now=v;sync();}});
+    v.addEventListener('ended',function(){
+      if(v.closest('.wv-m')) v.load();   /* back to its still picture */
+      var s=shop.filter(function(x){return seen.has(x);}); now=s[(s.indexOf(v)+1)%s.length]||null; if(now&&now.src) now.currentTime=0; sync();});
+    v.closest('.wv-v').addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'&&seen.has(v)&&now!==v&&!(now&&!now.muted&&!now.paused)){now=v;sync();}});   /* never cut off a film someone is listening to */
   });
   function label(k){var b=document.querySelector('[data-vp='+k+']');b.classList.toggle('off',off[k]);b.setAttribute('aria-label',(off[k]?'Play':'Pause')+(k==='hv'?' the video':' the videos'));}
   ['hv','wv'].forEach(function(k){label(k);document.querySelector('[data-vp='+k+']').addEventListener('click',function(){off[k]=!off[k];label(k);sync();});});
   new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['class']});
-  var film=document.getElementById('wvFilm'), snd=document.getElementById('wvSound');
-  snd.addEventListener('click',function(){
-    film.muted=!film.muted; snd.setAttribute('aria-pressed',!film.muted); snd.setAttribute('aria-label',film.muted?'Turn the sound on':'Turn the sound off');
-    if(!film.muted){now=film;seen.add(film);if(off.wv){off.wv=false;label('wv');}sync();}
-  });
+  /* sound: one film at a time */
+  var snds=[].slice.call(row.querySelectorAll('.wv-s'));
+  function film(b){return b.parentNode.querySelector('video');}
+  snds.forEach(function(b){b.addEventListener('click',function(){
+    var v=film(b), on=v.muted;
+    snds.forEach(function(x){var y=x===b&&on;film(x).muted=!y;x.setAttribute('aria-pressed',y);x.setAttribute('aria-label',x.getAttribute('aria-label').replace(/sound \w+/,'sound '+(y?'off':'on')));});
+    if(on){now=v;seen.add(v);if(off.wv){off.wv=false;label('wv');}sync();}
+  });});
   if(calm) heroV.removeAttribute('autoplay');
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)seen.add(e.target);else seen.delete(e.target);});sync();},{threshold:.5});
     io.observe(heroV); shop.forEach(function(v){io.observe(v);});
   } else {seen.add(heroV);shop.forEach(function(v){seen.add(v);});sync();}
-  row.querySelectorAll('.wv-c').forEach(function(c){
+  row.querySelectorAll('[data-piece]').forEach(function(c){
     var add=[].filter.call(document.querySelectorAll('#collection .add'),function(b){return b.dataset.name===c.dataset.piece;})[0], card=add&&add.closest('.card'); if(!card) return;
     c.querySelector('.wv-n span').textContent=card.querySelector('.price').textContent;
     c.querySelector('.wv-v').addEventListener('click',function(){card.querySelector('.qv-b').click();});
